@@ -4,7 +4,7 @@ import { t, type L, type Locale } from "@/lib/i18n";
 
 import { DocHeader } from "./doc-header";
 import { DocSection, lbl, period, rolesByDate } from "./doc-parts";
-import { DocEducation, DocFoot, DocLanguages, DocSkills } from "./doc-skills";
+import { DocEducation, DocFoot, DocLanguages, DocSkills, DocTools } from "./doc-skills";
 
 /**
  * Projects worth a recruiter's time, in the order they should read them. The
@@ -123,11 +123,12 @@ export function CvDoc({ locale }: { locale: Locale }) {
 
           <div className="cv-cols">
             <div className="cv-col">
-              <DocSkills locale={locale} />
+              <DocSkills locale={locale} withTools={false} />
             </div>
             <div className="cv-col">
               <DocEducation locale={locale} />
               <DocLanguages locale={locale} />
+              <DocTools locale={locale} />
             </div>
           </div>
         </div>

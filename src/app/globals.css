@@ -816,7 +816,7 @@ html[data-intro="play"] .intro {
 }
 
 .cv-flow .cv-panel > .cv-col > * + * {
-  margin-top: 4mm;
+  margin-top: 3mm;
 }
 
 .cv-flow .cv-panel > .cv-col {
@@ -828,7 +828,45 @@ html[data-intro="play"] .intro {
 }
 
 .cv-flow .cv-list > * + * {
-  margin-top: 2.1mm;
+  margin-top: 1.2mm;
+}
+
+.cv-flow {
+  font-size: 7.3pt;
+  line-height: 1.28;
+  padding: 6mm;
+}
+
+.cv-flow .cv-date {
+  font-size: 8.6pt;
+}
+
+.cv-flow .cv-h {
+  margin-bottom: 1.8mm;
+}
+
+.cv-flow .cv-text {
+  margin-top: 0.3mm;
+}
+
+.cv-flow .cv-more {
+  margin-top: 2mm;
+}
+
+.cv-flow .cv-foot-thanks img {
+  height: 10mm;
+}
+
+.cv-flow .cv-foot-chip {
+  padding: 1.2mm 3.5mm;
+}
+
+.cv-flow > * + * {
+  margin-top: 2.5mm;
+}
+
+.cv-flow .cv-panel {
+  padding: 5mm;
 }
 
 .cv-flow .cv-foot {
@@ -1057,18 +1095,11 @@ html[data-intro="play"] .intro {
   color: var(--cv-coral);
 }
 
-/* Skill stickers inside a selection frame, the way a design tool shows it. */
-/* Corner handles are background squares, not positioned boxes, for the
-   same reason. */
+/* Skill stickers. */
 .cv-stickers {
   display: flex;
   flex-wrap: wrap;
   gap: 1.5mm;
-  padding: 2.6mm;
-  border: 0.35mm solid #7aa7ff;
-  background:
-    linear-gradient(#ffffff, #ffffff) left top / 1.6mm 1.6mm no-repeat,
-    linear-gradient(#ffffff, #ffffff) right bottom / 1.6mm 1.6mm no-repeat;
 }
 
 .cv-sticker {

@@ -11,7 +11,7 @@ export const docLabels = {
   tools: { id: "Software", en: "Tools" },
   education: { id: "Pendidikan", en: "Education" },
   languages: { id: "Bahasa", en: "Languages" },
-  languageList: { id: "Indonesia (bahasa ibu), Inggris (profesional)", en: "Indonesian (native), English (professional)" },
+  languageList: { id: "Bahasa Indonesia (fasih), Bahasa Inggris (profesional)", en: "Indonesian (fluent), English (professional)" },
   products: { id: "Produk", en: "Products" },
   portfolio: { id: "Portofolio lengkap", en: "Full portfolio" },
   role: { id: "Peran", en: "Role" },

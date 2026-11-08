@@ -9,7 +9,15 @@ import { DocSection, coreSkills, lbl } from "./doc-parts";
  * Skills as stickers and tools as chips.
  * `compact` (the one-page resume) leaves out the practice line.
  */
-export function DocSkills({ locale, compact = false }: { locale: Locale; compact?: boolean }) {
+export function DocSkills({
+  locale,
+  compact = false,
+  withTools = true,
+}: {
+  locale: Locale;
+  compact?: boolean;
+  withTools?: boolean;
+}) {
   return (
     <>
       <DocSection label={lbl("skills", locale)}>
@@ -25,16 +33,23 @@ export function DocSkills({ locale, compact = false }: { locale: Locale; compact
         )}
       </DocSection>
 
-      <DocSection label={lbl("tools", locale)}>
-        <ul className="cv-tools">
-          {toolkit.software.map((tool) => (
-            <li key={tool} className="cv-tool">
-              {tool}
-            </li>
-          ))}
-        </ul>
-      </DocSection>
+      {withTools ? <DocTools locale={locale} /> : null}
     </>
+  );
+}
+
+/** Software chips. */
+export function DocTools({ locale }: { locale: Locale }) {
+  return (
+    <DocSection label={lbl("tools", locale)}>
+      <ul className="cv-tools">
+        {toolkit.software.map((tool) => (
+          <li key={tool} className="cv-tool">
+            {tool}
+          </li>
+        ))}
+      </ul>
+    </DocSection>
   );
 }
 
