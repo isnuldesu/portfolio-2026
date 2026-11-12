@@ -102,8 +102,8 @@ export const caseStudies: CaseStudy[] = [
     link: "https://lunapos.id",
     linkLabel: "lunapos.id",
     teaser: {
-      id: "SaaS kasir yang terdiri dari lima aplikasi. Merchant naik dari 1.000+ ke 4.500+ selama saya di produknya.",
-      en: "Point of sale SaaS spanning five apps. Merchants grew from 1,000+ to 4,500+ during my time on the product.",
+      id: "SaaS kasir yang terdiri dari lima aplikasi. Merchant naik dari 1.000+ ke 10.000+ selama saya di produknya.",
+      en: "Point of sale SaaS spanning five apps. Merchants grew from 1,000+ to 10,000+ during my time on the product.",
     },
     summary: {
       id: "Luna POS itu software as a service untuk pemilik usaha di Indonesia: pantau penjualan, stok barang, akuntansi, dan hubungan pelanggan dari satu akun. Saya masuk setelah produknya rilis, waktu lebih dari seribu merchant sudah bergantung padanya. Artinya setiap perubahan harus mendarat tanpa merusak toko yang sedang buka.",
@@ -118,7 +118,7 @@ export const caseStudies: CaseStudy[] = [
       { id: "Sembilan aplikasi berbagi satu model data, jadi keputusan di satu layar berlaku ke delapan lainnya.", en: "Nine apps share one data model, so a decision on one screen carries to the other eight." },
     ],
     results: [
-      { id: "Merchant aktif naik dari 1.000+ ke 4.500+ selama saya di produknya.", en: "Active merchants went from 1,000+ to 4,500+ over my time on the product." },
+      { id: "Merchant aktif naik dari 1.000+ ke 10.000+ selama saya di produknya.", en: "Active merchants went from 1,000+ to 10,000+ over my time on the product." },
       { id: "Sembilan aplikasi dirilis satu per satu, bukan satu peluncuran ulang besar.", en: "Nine apps shipped one at a time rather than as a single relaunch." },
       { id: "LUNITE dipakai lintas produk, jadi kerja UI/UX berhenti diulang dari nol.", en: "LUNITE is used across the products, so UI/UX work stopped restarting from scratch." },
     ],
@@ -156,8 +156,8 @@ export const caseStudies: CaseStudy[] = [
       {
         heading: { id: "Yang berubah", en: "What changed" },
         body: {
-          id: "Jumlah merchant naik dari 1.000+ waktu saya masuk jadi 4.500+ merchant aktif. Kenaikannya datang dari permukaan di atas yang dirilis satu per satu, bukan dari satu peluncuran ulang besar.",
-          en: "Merchant count went from 1,000+ when I joined to 4,500+ active merchants. Growth came from the surfaces above shipping one at a time rather than a single relaunch.",
+          id: "Jumlah merchant naik dari 1.000+ waktu saya masuk jadi 10.000+ merchant aktif. Kenaikannya datang dari permukaan di atas yang dirilis satu per satu, bukan dari satu peluncuran ulang besar.",
+          en: "Merchant count went from 1,000+ when I joined to 10,000+ active merchants. Growth came from the surfaces above shipping one at a time rather than a single relaunch.",
         },
       },
     ],
@@ -293,8 +293,8 @@ export const caseStudies: CaseStudy[] = [
       { href: "https://labasaku.com", label: "labasaku.com" },
     ],
     teaser: {
-      id: "Aplikasi pembukuan Laba.id di Android: catat penjualan, terima QRIS, cetak struk, semuanya dari ponsel. 10 rb+ download, rating 4,5 di Google Play.",
-      en: "Laba.id's bookkeeping app for Android: record a sale, take QRIS, print the receipt, all from the phone. 10K+ downloads, rated 4.5 on Google Play.",
+      id: "Aplikasi pembukuan Laba.id di Android: catat penjualan, terima QRIS, cetak struk, semuanya dari ponsel. Tersedia di Google Play.",
+      en: "Laba.id's bookkeeping app for Android: record a sale, take QRIS, print the receipt, all from the phone. Available on Google Play.",
     },
     summary: {
       id: "Laba Saku itu separuh mobile dari Laba.id. Aplikasinya menjawab tiga pertanyaan pemilik usaha setiap hari: berapa omzet hari ini, berapa pengeluarannya, dan berapa untung sebenarnya. Pemakainya menjalankan toko dari ponsel, di depan pelanggan, jadi setiap catatan harus selesai dalam hitungan detik.",
@@ -312,7 +312,6 @@ export const caseStudies: CaseStudy[] = [
       { id: "Dipakai lintas jenis usaha, dari toko kelontong sampai online shop, dengan alur yang tetap satu.", en: "Used across very different businesses, from corner shops to online sellers, with one flow for all of them." },
     ],
     results: [
-      { id: "10 rb+ download dan rating 4,5 dari 59 ulasan di Google Play (Oktober 2026).", en: "10K+ downloads and a 4.5 rating from 59 reviews on Google Play (October 2026)." },
       { id: "Masih dikembangkan: pembaruan terakhir 20 Juni 2026.", en: "Still in active development: last updated 20 June 2026." },
     ],
     sections: [
