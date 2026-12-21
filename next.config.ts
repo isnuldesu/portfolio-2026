@@ -27,6 +27,7 @@ const nextConfig: NextConfig = {
     // The root layout sits under [locale], so unmatched URLs get their own
     // full document in app/global-not-found.tsx.
     globalNotFound: true,
+    agentUpgrade: "security",
   },
   // The repo root, not the first package-lock.json found up the tree.
   turbopack: { root: path.resolve(process.cwd()) },
