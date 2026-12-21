@@ -385,6 +385,10 @@ export const caseStudies: CaseStudy[] = [
       { id: "Belum ada desainer sebelumnya. Warna, ikon, ukuran, huruf, komponen, design system, dan logo semuanya belum ada.", en: "There was no designer before this. Colour, icons, sizing, type, components, the design system, and the logo did not exist yet." },
       { id: "Dua produk sekaligus: web untuk pembukuan, mobile untuk mencatat saat kejadian.", en: "Two products at once: web for the books, mobile for recording as it happens." },
     ],
+    brief: {
+      id: "Dari product manager dan tim pengembang: aplikasi akuntansi untuk UMKM, di web dan di ponsel, dengan pengguna yang belum pernah belajar akuntansi. Belum ada desainer dan belum ada aset desain sama sekali.",
+      en: "From the product manager and the development team: an accounting app for MSMEs, on web and on mobile, for users who have never studied accounting. There was no designer yet and no design assets at all.",
+    },
     contribution: {
       owned: [
         {
