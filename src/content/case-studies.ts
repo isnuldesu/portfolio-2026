@@ -414,6 +414,24 @@ export const caseStudies: CaseStudy[] = [
           en: "A business owner moving from phone to desk does not have to relearn anything.",
         },
       },
+      {
+        question: {
+          id: "Pakai istilah akuntansi baku, atau bahasa sehari-hari?",
+          en: "Standard accounting terms, or everyday language?",
+        },
+        chose: {
+          id: "Bahasa sehari-hari di alur pencatatan, supaya baris pertama bisa diisi tanpa tahu debit dan kredit.",
+          en: "Everyday language in the recording flow, so the first line can be filled in without knowing debits and credits.",
+        },
+        because: {
+          id: "Penggunanya pemilik UMKM yang belum belajar akuntansi. Aplikasi pembukuan lain menuntut pemahaman itu sebelum baris pertama.",
+          en: "The users are MSME owners who have not studied accounting. Other bookkeeping apps require that understanding before the first line.",
+        },
+        rejected: {
+          id: "Istilah akuntansi baku yang dijelaskan lewat tooltip.",
+          en: "Standard accounting terms explained through tooltips.",
+        },
+      },
     ],
     results: [
       { id: "Rilis 23 Desember 2022 dan sampai sekarang masih dikembangkan.", en: "Released 23 December 2022 and still in active development." },

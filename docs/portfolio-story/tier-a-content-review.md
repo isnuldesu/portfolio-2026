@@ -43,14 +43,14 @@ Tidak ada catatan di vault (sudah dicari di seluruh Second Brain). Diisi dari te
 - Dampak, dari kamu: lebih dari 10 merchant (perkiraan), semuanya lewat koneksi stakeholder, belum ada adopsi luas.
 - Refleksi: belum keluar dari jaringan stakeholder. Kalimat "belum diuji merchant yang datang sendiri" dan pelajarannya turunan saya, ganti kalau kurang tepat.
 - Brief dan reframe: sengaja kosong. Kamu bilang idenya datang dari PM dan tim dev, tapi belum menyebut apa yang kamu pertanyakan atau ubah. Tidak saya karang.
-- Keputusan desain kedua: kosong. Kamu minta rekomendasi, tapi itu belum bisa tampil sebagai keputusan kamu sebelum kamu mengiyakan. Kandidatnya ada di bawah.
+- Keputusan desain kedua: kamu memilih A (bahasa sehari-hari). Sudah di situs. Alasan dan alternatif yang ditolak saya tulis dari teks masalah di halaman, bukan dari katamu. Ganti kalau alasan aslinya beda, atau kalau alternatif yang kamu tolak bukan tooltip.
 
-Kandidat keputusan kedua (BELUM di situs, hanya usulan, pilih yang memang kamu lakukan):
+Kandidat keputusan kedua (A dipilih):
 - A. Bahasa sehari-hari menggantikan istilah akuntansi di pencatatan (mis. "uang masuk" dan "uang keluar" alih-alih debit dan kredit). Alasan: masalah yang ditulis di halaman adalah pemilik UMKM yang belum belajar akuntansi. Ditolak: istilah akuntansi baku dengan tooltip penjelasan.
 - B. Laba Saku hanya untuk mencatat cepat, pembukuan penuh tetap di Laba Bisnis. Alasan: mencatat saat kejadian harus selesai dalam hitungan detik. Ditolak: semua fitur Bisnis dibawa ke ponsel.
 - C. Membangun design system sebelum layar pertama. Alasan: belum ada desainer sebelumnya dan dua produk berjalan bersamaan. Ditolak: mendesain layar per layar lalu merapikan belakangan.
 Rekomendasi saya: C, karena paling dekat dengan fakta yang sudah tertulis di halaman (tidak ada aset desain sebelumnya, dua produk sekaligus). A dan B masuk akal tapi saya tidak punya bukti kamu memilihnya.
 
 Perlu kamu jawab:
-1. Apa yang kamu pertanyakan atau ubah dari permintaan awal PM? Kalau tidak ada, brief dan reframe tetap kosong dan itu tidak masalah.
-2. Dari A, B, C: mana yang benar kamu lakukan, dan apa alasan serta alternatif yang kamu tolak dengan kata-katamu sendiri?
+1. Apa yang kamu pertanyakan atau ubah dari permintaan awal PM? Kalau tidak ada, brief dan reframe tetap kosong.
+2. Alasan keputusan A dan alternatif yang kamu tolak: sesuai tulisan di atas, atau ada yang beda?
