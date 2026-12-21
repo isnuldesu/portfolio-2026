@@ -149,6 +149,138 @@ export const caseStudies: CaseStudy[] = [
       { id: "Setiap perubahan mendarat di toko yang sedang buka. Tidak ada jendela untuk merombak.", en: "Every change lands in a shop that is open. There is no window for a rebuild." },
       { id: "Sembilan aplikasi berbagi satu model data, jadi keputusan di satu layar berlaku ke delapan lainnya.", en: "Nine apps share one data model, so a decision on one screen carries to the other eight." },
     ],
+    contribution: {
+      owned: [
+        {
+          id: "Desain produk untuk sembilan aplikasi LUNAPOS, dari riset layar sampai handoff.",
+          en: "Product design across the nine LUNAPOS apps, from screen research to handoff.",
+        },
+        {
+          id: "LUNITE, design system yang dipakai semua produknya.",
+          en: "LUNITE, the design system every product uses.",
+        },
+      ],
+      shared: [
+        {
+          id: "Aturan produk dan prioritas datang dari PM lewat PRD. Kelayakan teknis dijawab engineer, sering lewat komentar langsung di Figma.",
+          en: "Product rules and priorities came from the PM through the PRD. Technical feasibility was answered by engineers, often through comments right in Figma.",
+        },
+      ],
+    },
+    decisions: [
+      {
+        question: {
+          id: "Service charge di Web Merchant: satu kartu dengan pajak, atau berdiri sendiri?",
+          en: "Service charge in Web Merchant: one card with tax, or its own?",
+        },
+        chose: {
+          id: "Kartu sendiri, terpisah dari pajak outlet.",
+          en: "Its own card, apart from outlet tax.",
+        },
+        because: {
+          id: "Pajak dan service charge itu dua hal berbeda bagi merchant. Kalau tercampur di satu kartu, keduanya terbaca sebagai satu pengaturan.",
+          en: "Tax and service charge are two different things to a merchant. Mixed into one card, they read as a single setting.",
+        },
+        rejected: {
+          id: "Mempertahankan kartu Outlet Tax yang menampung keduanya.",
+          en: "Keeping the Outlet Tax card that held both.",
+        },
+      },
+      {
+        question: {
+          id: "Jadwal service charge berbasis jam: bagaimana menampilkannya tanpa membuat halaman panjang dan ramai?",
+          en: "Time based service charge: how to show it without a long, crowded page?",
+        },
+        chose: {
+          id: "Editor mingguan di modal. Kartu hanya menampilkan ringkasan per hari, dan halaman detail outlet cuma menampilkan jumlah jadwal.",
+          en: "A weekly editor in a modal. The card shows a per day summary, and the outlet detail page shows only the schedule count.",
+        },
+        because: {
+          id: "Catatan dari PM: jangan terlalu ramai dan panjang. Daftar jadwal lengkap yang ditampilkan langsung membuat halaman detail memanjang.",
+          en: "The PM's note was to keep it from getting crowded and long. A full schedule list shown inline made the detail page grow.",
+        },
+        rejected: {
+          id: "Daftar jadwal lengkap langsung di halaman detail outlet.",
+          en: "The full schedule list inline on the outlet detail page.",
+        },
+      },
+      {
+        question: {
+          id: "Split Payment by Pax: bagaimana angkanya tetap masuk akal waktu kasir mengubah nominal satu pax?",
+          en: "Split Payment by Pax: how do the numbers stay sensible when a cashier edits one pax?",
+        },
+        chose: {
+          id: "Bawaannya bagi rata dan dibulatkan ke bawah, sisa pembulatan masuk ke pax terakhir. Kalau satu pax diubah, pax itu tetap di nilai barunya dan sisanya dibagi ulang ke pax lain. Rp104.000 untuk tiga pax jadi 34.666, 34.666, dan 34.668.",
+          en: "The default is an even split rounded down, with the rounding remainder going to the last pax. When one pax is edited it stays at its new value and the rest is redistributed across the others. Rp104,000 across three pax becomes 34,666, 34,666, and 34,668.",
+        },
+        because: {
+          id: "Total semua pax harus selalu sama dengan tagihan, dan kasir tidak mau menghitung ulang di kepala. Aturannya sederhana supaya bisa ditebak.",
+          en: "The pax must always add up to the bill, and a cashier does not want to redo the sum in their head. The rule is simple enough to predict.",
+        },
+        rejected: {
+          id: "Dua tab terpisah, Bagi Rata dan Nominal Khusus. Digabung jadi satu tab Nominal, dengan Per Produk sebagai mode kedua.",
+          en: "Two separate tabs, Even Split and Custom Amount. Merged into one Amount tab, with By Item as the second mode.",
+        },
+      },
+      {
+        question: {
+          id: "Hold & Fire: bagaimana kasir melihat berapa qty yang ditahan dan berapa yang diproses?",
+          en: "Hold & Fire: how does a cashier see how many units are held and how many are fired?",
+        },
+        chose: {
+          id: "Angka besar dengan bar segmen, misalnya 3 / 5 akan diproses. Proses merah, Tahan biru. Tanpa status printer.",
+          en: "A large number with a segmented bar, such as 3 / 5 to fire. Fire is red, Hold is blue. No printer status.",
+        },
+        because: {
+          id: "Bar selebar 150 px berapa pun qty-nya, dan angkanya memberi jumlah pasti. Status printer dibuang karena sistem tidak bisa tahu cetaknya berhasil atau gagal, dan itu terlalu teknis untuk kasir.",
+          en: "The bar stays 150 px wide whatever the quantity, and the number gives the exact count. Printer status was dropped because the system cannot tell whether a print worked, and that is too technical for a cashier.",
+        },
+        rejected: {
+          id: "Satu titik per qty, yang merepotkan begitu qty lebih dari lima.",
+          en: "One dot per unit, which gets unwieldy past five.",
+        },
+      },
+      {
+        question: {
+          id: "Table View untuk KDS: seberapa mirip dengan denah meja di POS?",
+          en: "A Table View for the KDS: how closely should it follow the POS table plan?",
+        },
+        chose: {
+          id: "Denah meja yang sama persis dengan POS, tapi isi ubinnya isi dapur: meja, pelanggan, jumlah Fire, dan timer. Satu kartu untuk satu Fire, tanpa aksi massal per meja.",
+          en: "The same table plan as the POS, but with kitchen content in the tiles: table, customer, Fire count, and timer. One card per Fire, and no bulk action per table.",
+        },
+        because: {
+          id: "PM mensyaratkan tampilan seperti View Table di POS. Dapur tidak perlu harga dan tamu, jadi isinya tetap isi KDS.",
+          en: "The PM required it to look like the POS table view. A kitchen does not need prices or guests, so the contents stay kitchen contents.",
+        },
+        rejected: {
+          id: "Grid seragam dan kartu per produk. Keduanya saya gambar, lalu dipindah ke halaman eksplorasi.",
+          en: "A uniform grid and a card per product. I drew both, then moved them to an explorations page.",
+        },
+      },
+    ],
+    reflection: {
+      didntWork: [
+        {
+          id: "Saya mengusulkan jadwal service charge yang boleh melewati tengah malam, misalnya 22.00 sampai 02.00, sebelum bertanya ke backend. Komentar engineer di Figma menunjukkan sistemnya tidak bisa lintas hari, jadi aturan itu saya cabut dan editornya saya ubah.",
+          en: "I proposed service charge schedules that could run past midnight, such as 22:00 to 02:00, before asking the backend. An engineer's comment in Figma showed the system cannot cross days, so I withdrew the rule and reworked the editor.",
+        },
+        {
+          id: "Versi pertama Split Payment membingungkan, bahkan buat saya sendiri: tiap pax membuka layar lain dan aksinya tersebar. Saya membandingkan tiga layout. Beberapa hari kemudian, pengamatan aplikasi aslinya mengubah aturan jumlah pax dan titik masuknya.",
+          en: "The first Split Payment was confusing, even to me: every pax opened another screen and the actions were scattered. I compared three layouts. A few days later, watching the real app changed the pax rule and the entry point.",
+        },
+      ],
+      doDifferently: [
+        {
+          id: "Tanyakan batasan backend sebelum merancang aturan, bukan sesudahnya.",
+          en: "Ask about backend limits before designing a rule, not after.",
+        },
+        {
+          id: "Amati aplikasi yang sedang dipakai sebelum menggambar layar baru, bukan sesudahnya.",
+          en: "Watch the live app before drawing a new screen, not after.",
+        },
+      ],
+    },
     results: [
       { id: "Merchant aktif naik dari 1.000+ ke 10.000+ selama saya di produknya.", en: "Active merchants went from 1,000+ to 10,000+ over my time on the product." },
       { id: "Sembilan aplikasi dirilis satu per satu, bukan satu peluncuran ulang besar.", en: "Nine apps shipped one at a time rather than as a single relaunch." },
