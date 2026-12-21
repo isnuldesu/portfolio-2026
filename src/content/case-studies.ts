@@ -1480,6 +1480,10 @@ export const caseStudies: CaseStudy[] = [
     reflection: {
       didntWork: [
         {
+          id: "Targetnya 435 Founding Member, dan yang tercapai sekitar 100. Cabang kebugaran pertama yang belum punya rekam jejak dan belum pernah buka sebelumnya membuat angka itu jauh lebih sulit dari perkiraan.",
+          en: "The target was 435 Founding Members and about 100 were reached. A first fitness branch with no track record and no previous opening made that number much harder than expected.",
+        },
+        {
           id: "Rencana pertama mengejar jumlah lead dan proyeksi ROI 183% dari iklan Rp350 juta. Saya tinggalkan karena lead yang tidak qualified hanya menambah biaya.",
           en: "The first plan chased lead volume and a projected 183% ROI on Rp350 million of ads. I dropped it because unqualified leads only add cost.",
         },
@@ -1498,6 +1502,10 @@ export const caseStudies: CaseStudy[] = [
       ],
       doDifferently: [
         {
+          id: "Untuk lini baru tanpa rekam jejak, kalibrasi ulang target setelah data konversi nyata dari beberapa minggu pertama masuk, bukan bertahan di angka awal.",
+          en: "For a new line with no track record, recalibrate the target once real conversion data from the first few weeks comes in, instead of holding to the opening number.",
+        },
+        {
           id: "Buat akun per staf dan uji pencadangan sebelum serah terima, bukan mencatatnya sebagai kondisi yang diketahui.",
           en: "Create a login for each staff member and test the backup before handover, instead of recording them as known conditions.",
         },
@@ -1513,6 +1521,14 @@ export const caseStudies: CaseStudy[] = [
       { id: "Dokumentasi pemakaian ditulis supaya sistemnya bisa diserahkan, bukan bergantung pada saya.", en: "Usage documentation was written so the system could be handed over rather than depend on me." },
     ],
     impact: [
+      {
+        kind: "observed",
+        source: { id: "Perkiraan saya, belum diaudit", en: "My estimate, not audited" },
+        text: {
+          id: "Sekitar 100 Founding Member tercapai dari target 435. Targetnya ternyata terlalu tinggi untuk soft opening cabang pertama yang belum punya rekam jejak.",
+          en: "About 100 Founding Members were reached against a target of 435. The target turned out too high for the soft opening of a first branch with no track record.",
+        },
+      },
       {
         kind: "observed",
         source: { id: "Landing page dan back office", en: "Landing page and back office" },

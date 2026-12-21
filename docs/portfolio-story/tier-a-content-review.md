@@ -29,10 +29,10 @@ Sumber: `samase-sports-club/12 - Marketing Strategy 2026` (Executive Summary, ta
 - Lima keputusan dengan alasan dan yang ditolak, brief dan reframe, peran.
 - Dampak: tiga butir berlabel "pengamatan" dengan sumbernya: landing page live, back office dipakai tim, dan serah terima tertulis (33 akun dan layanan, owner dari satu jadi empat).
 - Empat kegagalan, dua terakhir dari berita acara: semua operasi lewat satu akun bersama, dan pencadangan basis data yang tidak berjalan.
-- Masih kosong: angka bisnis. Vault hanya berisi target 435 Founding Member (estimasi kerja). Pipeline kanban dan daily note masih template kosong.
+- Hasil Founding Member: sekitar 100 dari target 435 (dari kamu, ditulis sebagai perkiraan, belum diaudit). Biaya per member aktual masih kosong; vault hanya berisi target.
 
 Perlu kamu jawab:
-1. Berapa Founding Member yang benar-benar terdaftar saat grand opening, dan berapa biaya per member aktual?
+1. Berapa tepatnya Founding Member yang terdaftar, dan berapa biaya per member aktual? Sekarang tertulis "sekitar 100".
 2. Rencana awal "ROI 183% dengan iklan Rp350 juta" itu rencana kamu sendiri atau dokumen klien sebelumnya? Saya menulisnya sebagai "rencana awal" dan "saya tinggalkan". Koreksi kalau salah.
 3. Alasan dua nada (netral digital, Islamic lifestyle offline) tidak tercatat. Kalimat alasannya saya turunkan sendiri. Ganti dengan alasan yang sebenarnya.
 
