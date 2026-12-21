@@ -419,6 +419,45 @@ export const caseStudies: CaseStudy[] = [
       { id: "Rilis 23 Desember 2022 dan sampai sekarang masih dikembangkan.", en: "Released 23 December 2022 and still in active development." },
       { id: "Laba Bisnis dan Laba Saku berbagi token dan komponen yang sama.", en: "Laba Bisnis and Laba Saku share the same tokens and components." },
     ],
+    impact: [
+      {
+        kind: "observed",
+        source: { id: "Kondisi saat ini, dari saya", en: "Current state, from me" },
+        text: {
+          id: "Rilis 23 Desember 2022 dan sampai sekarang masih dikembangkan.",
+          en: "Released 23 December 2022 and still in active development.",
+        },
+      },
+      {
+        kind: "observed",
+        source: { id: "Perkiraan saya, belum diaudit", en: "My estimate, not audited" },
+        text: {
+          id: "Penggunanya baru lebih dari 10 merchant, dan semuanya datang lewat koneksi stakeholder. Belum ada adopsi yang lebih luas.",
+          en: "It has just over 10 merchants so far, all of them reached through stakeholder connections. There is no wider adoption yet.",
+        },
+      },
+      {
+        kind: "observed",
+        text: {
+          id: "Laba Bisnis dan Laba Saku berbagi token dan komponen yang sama.",
+          en: "Laba Bisnis and Laba Saku share the same tokens and components.",
+        },
+      },
+    ],
+    reflection: {
+      didntWork: [
+        {
+          id: "Produknya sudah rilis, tapi belum keluar dari jaringan stakeholder. Desainnya belum diuji oleh merchant yang datang sendiri tanpa perantara.",
+          en: "The product has shipped but has not left the stakeholders' network. The design has not yet been tested by merchants who arrive on their own.",
+        },
+      ],
+      doDifferently: [
+        {
+          id: "Ajak merchant di luar jaringan stakeholder mencoba lebih awal, supaya kelemahan di onboarding terlihat sebelum rilis.",
+          en: "Bring in merchants from outside the stakeholders' network earlier, so weak spots in onboarding show up before release.",
+        },
+      ],
+    },
     sections: [
       {
         heading: { id: "Membangun sisi desainnya", en: "Founding the design side" },
@@ -1599,6 +1638,20 @@ export const caseStudies: CaseStudy[] = [
           id: "Gym yang belum buka tidak bisa menjual pengalaman, jadi yang dijual adalah posisi: menjadi anggota pertama dengan harga yang tidak akan kembali. Halaman pricing menampilkan paket per unit dengan harga coret dan label paling laku, dan logika Founding Member menempel di halaman, bukan ditulis ulang tiap kampanye.",
           en: "A gym that has not opened cannot sell the experience, so what it sells is a position: being among the first members at a price that will not come back. The pricing page lays out packages per unit with struck-through prices and a most-popular tag, and the Founding Member logic lives in the page rather than being rewritten each campaign.",
         },
+        bullets: [
+          {
+            id: "Per 21 Desember 2026, halaman pricing menandai semuanya Early Bird, terbatas selama kuota tersedia.",
+            en: "As of 21 December 2026, the pricing page marks everything as Early Bird, limited while the quota lasts.",
+          },
+          {
+            id: "Private training Fitspace: 4 sesi Rp2.000.000 (normal Rp2.600.000), 8 sesi Rp3.600.000 (Rp5.200.000), 16 sesi Rp6.400.000 (Rp10.400.000). Semakin banyak sesi, semakin murah per sesi: Rp500.000, Rp450.000, lalu Rp400.000.",
+            en: "Fitspace private training: 4 sessions Rp2,000,000 (normally Rp2,600,000), 8 sessions Rp3,600,000 (Rp5,200,000), 16 sessions Rp6,400,000 (Rp10,400,000). The more sessions, the cheaper each one: Rp500,000, Rp450,000, then Rp400,000.",
+          },
+          {
+            id: "Physio: paket 10 sesi Rp3.750.000 diberi label paling laku, dan kunjungan pertama di venue baru Rp375.000.",
+            en: "Physio: the 10 session package at Rp3,750,000 carries the most popular tag, and a first visit at the new venue is Rp375,000.",
+          },
+        ],
       },
       {
         heading: { id: "Lalu back office yang menjalankannya", en: "Then the back office that runs it" },

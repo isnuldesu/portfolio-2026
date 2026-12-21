@@ -38,12 +38,19 @@ Perlu kamu jawab:
 
 ## Laba.id
 
-Tidak ada catatan di vault mana pun (sudah dicari di seluruh Second Brain).
-- Hanya diisi dari teks yang sudah ada di halaman: peran (seluruh sisi desain), dibagi dengan PM dan tim dev, dan satu keputusan (dua produk di satu sistem).
-- Kosong: brief, reframe, dampak, refleksi.
+Tidak ada catatan di vault (sudah dicari di seluruh Second Brain). Diisi dari teks halaman dan jawaban kamu.
+- Peran dan satu keputusan (dua produk di satu sistem), dari teks halaman.
+- Dampak, dari kamu: lebih dari 10 merchant (perkiraan), semuanya lewat koneksi stakeholder, belum ada adopsi luas.
+- Refleksi: belum keluar dari jaringan stakeholder. Kalimat "belum diuji merchant yang datang sendiri" dan pelajarannya turunan saya, ganti kalau kurang tepat.
+- Brief dan reframe: sengaja kosong. Kamu bilang idenya datang dari PM dan tim dev, tapi belum menyebut apa yang kamu pertanyakan atau ubah. Tidak saya karang.
+- Keputusan desain kedua: kosong. Kamu minta rekomendasi, tapi itu belum bisa tampil sebagai keputusan kamu sebelum kamu mengiyakan. Kandidatnya ada di bawah.
+
+Kandidat keputusan kedua (BELUM di situs, hanya usulan, pilih yang memang kamu lakukan):
+- A. Bahasa sehari-hari menggantikan istilah akuntansi di pencatatan (mis. "uang masuk" dan "uang keluar" alih-alih debit dan kredit). Alasan: masalah yang ditulis di halaman adalah pemilik UMKM yang belum belajar akuntansi. Ditolak: istilah akuntansi baku dengan tooltip penjelasan.
+- B. Laba Saku hanya untuk mencatat cepat, pembukuan penuh tetap di Laba Bisnis. Alasan: mencatat saat kejadian harus selesai dalam hitungan detik. Ditolak: semua fitur Bisnis dibawa ke ponsel.
+- C. Membangun design system sebelum layar pertama. Alasan: belum ada desainer sebelumnya dan dua produk berjalan bersamaan. Ditolak: mendesain layar per layar lalu merapikan belakangan.
+Rekomendasi saya: C, karena paling dekat dengan fakta yang sudah tertulis di halaman (tidak ada aset desain sebelumnya, dua produk sekaligus). A dan B masuk akal tapi saya tidak punya bukti kamu memilihnya.
 
 Perlu kamu jawab:
-1. Waktu ide datang dari PM, apa yang kamu pertanyakan atau ubah dari permintaan awal?
-2. Satu keputusan desain untuk pengguna non-akuntan: pilihan, alasan, dan yang ditolak.
-3. Ada angka (pengguna, transaksi tercatat, onboarding selesai)? Kalau belum diukur, tulis jujur "belum diukur".
-4. Yang tidak berhasil, dan yang akan diubah hari ini.
+1. Apa yang kamu pertanyakan atau ubah dari permintaan awal PM? Kalau tidak ada, brief dan reframe tetap kosong dan itu tidak masalah.
+2. Dari A, B, C: mana yang benar kamu lakukan, dan apa alasan serta alternatif yang kamu tolak dengan kata-katamu sendiri?
