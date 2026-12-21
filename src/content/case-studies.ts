@@ -1537,8 +1537,8 @@ export const caseStudies: CaseStudy[] = [
     reflection: {
       didntWork: [
         {
-          id: "Targetnya 435 Founding Member, dan yang tercapai sekitar 100. Cabang kebugaran pertama yang belum punya rekam jejak dan belum pernah buka sebelumnya membuat angka itu jauh lebih sulit dari perkiraan.",
-          en: "The target was 435 Founding Members and about 100 were reached. A first fitness branch with no track record and no previous opening made that number much harder than expected.",
+          id: "Targetnya 435 Founding Member, dan yang tercapai lebih dari 100. Cabang kebugaran pertama yang belum punya rekam jejak dan belum pernah buka sebelumnya membuat angka itu jauh lebih sulit dari perkiraan.",
+          en: "The target was 435 Founding Members and more than 100 were reached. A first fitness branch with no track record and no previous opening made that number much harder than expected.",
         },
         {
           id: "Rencana pertama mengejar jumlah lead dan proyeksi ROI 183% dari iklan Rp350 juta. Saya tinggalkan karena lead yang tidak qualified hanya menambah biaya.",
@@ -1582,8 +1582,8 @@ export const caseStudies: CaseStudy[] = [
         kind: "observed",
         source: { id: "Perkiraan saya, belum diaudit", en: "My estimate, not audited" },
         text: {
-          id: "Sekitar 100 Founding Member tercapai dari target 435. Targetnya ternyata terlalu tinggi untuk soft opening cabang pertama yang belum punya rekam jejak.",
-          en: "About 100 Founding Members were reached against a target of 435. The target turned out too high for the soft opening of a first branch with no track record.",
+          id: "Lebih dari 100 Founding Member tercapai dari target 435. Targetnya ternyata terlalu tinggi untuk soft opening cabang pertama yang belum punya rekam jejak.",
+          en: "More than 100 Founding Members were reached against a target of 435. The target turned out too high for the soft opening of a first branch with no track record.",
         },
       },
       {

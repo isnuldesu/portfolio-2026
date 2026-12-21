@@ -29,10 +29,10 @@ Sumber: `samase-sports-club/12 - Marketing Strategy 2026` (Executive Summary, ta
 - Lima keputusan dengan alasan dan yang ditolak, brief dan reframe, peran.
 - Dampak: tiga butir berlabel "pengamatan" dengan sumbernya: landing page live, back office dipakai tim, dan serah terima tertulis (33 akun dan layanan, owner dari satu jadi empat).
 - Empat kegagalan, dua terakhir dari berita acara: semua operasi lewat satu akun bersama, dan pencadangan basis data yang tidak berjalan.
-- Hasil Founding Member: sekitar 100 dari target 435 (dari kamu, ditulis sebagai perkiraan, belum diaudit). Biaya per member aktual masih kosong; vault hanya berisi target.
+- Hasil Founding Member: lebih dari 100 dari target 435 (dari kamu, ditulis sebagai perkiraan, belum diaudit). Biaya per member aktual masih kosong; vault hanya berisi target.
 
 Perlu kamu jawab:
-1. Berapa tepatnya Founding Member yang terdaftar, dan berapa biaya per member aktual? Sekarang tertulis "sekitar 100".
+1. Berapa tepatnya Founding Member yang terdaftar, dan berapa biaya per member aktual? Sekarang tertulis "lebih dari 100".
 2. Rencana awal "ROI 183% dengan iklan Rp350 juta" itu rencana kamu sendiri atau dokumen klien sebelumnya? Saya menulisnya sebagai "rencana awal" dan "saya tinggalkan". Koreksi kalau salah.
 3. Alasan dua nada (netral digital, Islamic lifestyle offline) tidak tercatat. Kalimat alasannya saya turunkan sendiri. Ganti dengan alasan yang sebenarnya.
 
@@ -43,7 +43,7 @@ Tidak ada catatan di vault (sudah dicari di seluruh Second Brain). Diisi dari te
 - Dampak, dari kamu: lebih dari 10 merchant (perkiraan), semuanya lewat koneksi stakeholder, belum ada adopsi luas.
 - Refleksi: belum keluar dari jaringan stakeholder. Kalimat "belum diuji merchant yang datang sendiri" dan pelajarannya turunan saya, ganti kalau kurang tepat.
 - Brief dan reframe: sengaja kosong. Kamu bilang idenya datang dari PM dan tim dev, tapi belum menyebut apa yang kamu pertanyakan atau ubah. Tidak saya karang.
-- Keputusan desain kedua: kamu memilih A (bahasa sehari-hari). Sudah di situs. Alasan dan alternatif yang ditolak saya tulis dari teks masalah di halaman, bukan dari katamu. Ganti kalau alasan aslinya beda, atau kalau alternatif yang kamu tolak bukan tooltip.
+- Keputusan desain kedua: kamu memilih A (bahasa sehari-hari). Sudah di situs. Alasan dan alternatif yang ditolak (tooltip) saya tulis dari teks masalah di halaman, dan kamu sudah mengiyakan alasan A.
 
 Kandidat keputusan kedua (A dipilih):
 - A. Bahasa sehari-hari menggantikan istilah akuntansi di pencatatan (mis. "uang masuk" dan "uang keluar" alih-alih debit dan kredit). Alasan: masalah yang ditulis di halaman adalah pemilik UMKM yang belum belajar akuntansi. Ditolak: istilah akuntansi baku dengan tooltip penjelasan.
