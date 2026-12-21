@@ -2,12 +2,12 @@ import { notFound } from "next/navigation";
 
 import { Contact } from "@/components/site/contact";
 import { Experience } from "@/components/site/experience";
-import { HomeShowcase, type ShowcaseItem } from "@/components/site/home-showcase";
 import { IntroLoader } from "@/components/site/intro-loader";
 import { MotionProvider } from "@/components/site/motion-provider";
 import { PageSheet } from "@/components/site/page-sheet";
 import { SiteFooter } from "@/components/site/site-footer";
 import { Testimonials } from "@/components/site/testimonials";
+import { WorkGrid, type WorkGroup, type WorkItem } from "@/components/site/work-grid";
 import { caseStudies } from "@/content/case-studies";
 import { person } from "@/content/site";
 import { ui } from "@/content/ui";
@@ -23,7 +23,13 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
 
-  const items: ShowcaseItem[] = caseStudies.map((study) => ({
+  const groupOf = (discipline: string): WorkGroup => {
+    if (discipline === "Type design") return "type";
+    if (/^(Product design|Mobile app design|UI\/UX design|Web design)$/.test(discipline)) return "product";
+    return "brand";
+  };
+
+  const items: WorkItem[] = caseStudies.map((study) => ({
     slug: study.slug,
     title: study.title,
     cover: study.cover,
@@ -32,7 +38,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
     year: study.year,
     discipline: t(study.discipline, locale),
     teaser: t(study.teaser, locale),
-    result: study.results?.[0] ? t(study.results[0], locale) : undefined,
+    group: groupOf(study.discipline.en),
   }));
 
   return (
@@ -49,16 +55,11 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
           </h1>
         </section>
 
-        <HomeShowcase
+        <WorkGrid
           items={items}
           locale={locale}
-          labels={{
-            role: t(ui.caseStudy.role, locale),
-            year: t(ui.caseStudy.duration, locale),
-            result: t(ui.caseStudy.impact, locale),
-            view: t(ui.caseStudy.viewCase, locale),
-            selected: t(ui.work.eyebrow, locale),
-          }}
+          eyebrow={t(ui.work.eyebrow, locale)}
+          view={t(ui.caseStudy.viewCase, locale)}
         />
 
         <div className="flex flex-col">
