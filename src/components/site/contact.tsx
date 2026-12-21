@@ -89,7 +89,7 @@ export function Contact() {
           <ContactChannels />
         </div>
 
-        <p className="label-mono mt-14 text-muted-foreground">{t(ui.reach.brief, locale)}</p>
+        <p className="label-text mt-14 text-muted-foreground">{t(ui.reach.brief, locale)}</p>
 
         {status === "sent" ? (
           <div className="mt-10 rounded-2xl bg-muted p-8 text-center">
@@ -221,7 +221,7 @@ export function Contact() {
               {t(ui.form.orEmail, locale)}{" "}
               <a
                 href={`mailto:${person.email}`}
-                className="font-mono text-foreground/80 underline-offset-4 hover:text-foreground hover:underline"
+                className="text-foreground/80 underline-offset-4 hover:text-foreground hover:underline"
               >
                 {person.email}
               </a>

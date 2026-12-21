@@ -37,7 +37,7 @@ export function FontSpecimen({ specimen }: { specimen: Specimen }) {
         <h2 className="font-display text-2xl font-medium tracking-tight md:text-3xl">
           {t(ui.specimen.heading, locale)}
         </h2>
-        <p className="label-mono text-muted-foreground">
+        <p className="label-text text-muted-foreground">
           {specimen.glyphs} {t(ui.specimen.glyphs, locale)} ·{" "}
           {specimen.styles.length} {t(ui.specimen.styles, locale)}
         </p>
@@ -46,7 +46,7 @@ export function FontSpecimen({ specimen }: { specimen: Specimen }) {
       {/* Type something and watch it set in the real face. */}
       <div className="mt-8">
         <div className="flex flex-wrap items-center gap-4 border-y border-border py-4">
-          <label htmlFor={inputId} className="label-mono text-muted-foreground">
+          <label htmlFor={inputId} className="label-text text-muted-foreground">
             {t(ui.specimen.tryIt, locale)}
           </label>
           <input
@@ -57,7 +57,7 @@ export function FontSpecimen({ specimen }: { specimen: Specimen }) {
             placeholder={sample}
             className="min-w-0 flex-1 border-b border-border bg-transparent px-1 py-2 text-sm outline-none focus-visible:border-foreground focus-visible:ring-0"
           />
-          <label htmlFor={sizeId} className="label-mono text-muted-foreground">
+          <label htmlFor={sizeId} className="label-text text-muted-foreground">
             {size}px
           </label>
           <input
@@ -111,7 +111,7 @@ export function FontSpecimen({ specimen }: { specimen: Specimen }) {
               >
                 {typed}
               </span>
-              <span className="label-mono text-muted-foreground">{style.label}</span>
+              <span className="label-text text-muted-foreground">{style.label}</span>
             </li>
           ))}
         </ul>
@@ -119,7 +119,7 @@ export function FontSpecimen({ specimen }: { specimen: Specimen }) {
 
       {/* Character set, read off the font's own cmap. */}
       <div className="mt-10">
-        <p className="label-mono text-muted-foreground">
+        <p className="label-text text-muted-foreground">
           {t(ui.specimen.characterSet, locale)}
         </p>
         <ul className="mt-4 -ml-0.5 flex flex-wrap border-t border-border pt-0.5">

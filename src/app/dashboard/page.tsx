@@ -27,7 +27,7 @@ function tally<T extends string | null>(rows: T[]) {
 function Stat({ label, value }: { label: string; value: string | number }) {
   return (
     <div className="rounded-2xl bg-muted p-5">
-      <p className="label-mono text-muted-foreground">{label}</p>
+      <p className="label-text text-muted-foreground">{label}</p>
       <p className="font-display mt-2 text-4xl font-bold leading-none tabular-nums">{value}</p>
     </div>
   );
@@ -99,7 +99,7 @@ export default async function Dashboard() {
 
   return (
     <Shell>
-      <p className="label-mono text-muted-foreground">Portfolio</p>
+      <p className="label-text text-muted-foreground">Portfolio</p>
       <h1 className="font-display mt-3 text-4xl font-bold md:text-5xl">
         Dashboard
       </h1>
@@ -119,7 +119,7 @@ export default async function Dashboard() {
         <ul className="mt-6 border-t border-border">
           {byDay.slice(0, 30).map(([day, count]) => (
             <li key={day} className="flex items-center gap-4 border-b border-border py-2">
-              <span className="label-mono w-28 shrink-0 text-muted-foreground">{day}</span>
+              <span className="label-text w-28 shrink-0 text-muted-foreground">{day}</span>
               <span
                 aria-hidden="true"
                 className="h-2.5 rounded-full"
@@ -128,7 +128,7 @@ export default async function Dashboard() {
                   background: "var(--coral-block)",
                 }}
               />
-              <span className="label-mono ml-auto shrink-0">{count}</span>
+              <span className="label-text ml-auto shrink-0">{count}</span>
             </li>
           ))}
           {byDay.length === 0 ? (
@@ -146,7 +146,7 @@ export default async function Dashboard() {
             {byPath.map(([path, count]) => (
               <li key={path} className="flex gap-4 border-b border-border py-2 text-sm">
                 <span className="truncate">{path}</span>
-                <span className="label-mono ml-auto shrink-0 text-muted-foreground">
+                <span className="label-text ml-auto shrink-0 text-muted-foreground">
                   {count}
                 </span>
               </li>
@@ -165,7 +165,7 @@ export default async function Dashboard() {
                 className="flex gap-4 border-b border-border py-2 text-sm"
               >
                 <span className="truncate">{label}</span>
-                <span className="label-mono ml-auto shrink-0 text-muted-foreground">
+                <span className="label-text ml-auto shrink-0 text-muted-foreground">
                   {count}
                 </span>
               </li>
@@ -189,7 +189,7 @@ export default async function Dashboard() {
                 >
                   {message.email}
                 </a>
-                <span className="label-mono ml-auto text-muted-foreground">
+                <span className="label-text ml-auto text-muted-foreground">
                   {message.created_at.slice(0, 16).replace("T", " ")}
                 </span>
               </div>

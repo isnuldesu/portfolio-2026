@@ -8,7 +8,7 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-mono: var(--font-body);
   --font-heading: var(--font-sans);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
@@ -144,7 +144,7 @@
 --------------------------------------------------------------------------- */
 
 :root {
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
 
   --background: #ffffff;
   --sheet: #ffffff;
@@ -206,15 +206,14 @@ html {
   color: #fff;
 }
 
-/* Headings run in Host Grotesk at a tight track. */
+/* Headings run in Switzer at a tight track. */
 .font-display {
-  font-family: var(--font-host-grotesk), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
   letter-spacing: -0.03em;
 }
 
-/* Mono labels, set in Geist Mono. */
-.label-mono {
-  font-family: var(--font-geist-mono), ui-monospace, monospace;
+/* Small labels: the body face, told apart by size, weight and tracking. */
+.label-text {
   font-size: 0.75rem;
   letter-spacing: 0.06em;
 }
@@ -337,8 +336,7 @@ html.dark {
 --------------------------------------------------------------------------- */
 
 .theme-square {
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-mono-sq: var(--font-geist-mono), ui-monospace, monospace;
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
 
   --background: #ffffff;
   --sheet: #ffffff;
@@ -387,8 +385,8 @@ html.dark {
   --ring: oklch(0.72 0.16 20 / 45%);
 }
 
-.theme-square .sq-mono {
-  font-family: var(--font-mono-sq);
+.theme-square .sq-label {
+  font-weight: 500;
   font-size: 12px;
   line-height: 18px;
   letter-spacing: 0;
@@ -397,7 +395,7 @@ html.dark {
 /* Market's heading-30: 32/40 bold, tight. */
 .theme-square .sq-h1,
 .theme-square .sq-h2 {
-  font-family: var(--font-host-grotesk), var(--font-sans);
+  font-family: var(--font-display), var(--font-sans);
 }
 
 .theme-square .sq-h1 {
@@ -473,7 +471,7 @@ html[data-intro="play"] .intro {
   overflow: hidden;
   /* Room for the letters' descent so the clip never shaves them. */
   padding-block: 0.08em;
-  font-family: var(--font-host-grotesk), var(--font-sans);
+  font-family: var(--font-display), var(--font-sans);
   font-weight: 800;
   font-size: clamp(3.5rem, 15vw, 13rem);
   line-height: 0.9;
@@ -604,7 +602,7 @@ html[data-intro="play"] .intro {
 }
 
 .case-curtain-title {
-  font-family: var(--font-host-grotesk), var(--font-sans);
+  font-family: var(--font-display), var(--font-sans);
   font-weight: 700;
   font-size: clamp(2.5rem, 7vw, 6rem);
   letter-spacing: -0.03em;
@@ -734,49 +732,48 @@ html[data-intro="play"] .intro {
 /* Static (non-variable) cuts of the site fonts, for print only. Chrome turns
    variable fonts into Type 3 glyphs when it writes a PDF, and some ATS
    parsers lose the spaces between bold words in those. Static TrueType
-   embeds as real text. All three families are OFL. */
+   embeds as real text. Both families are free for commercial use (Fontshare). */
 @font-face {
-  font-family: "Inter Print";
-  src: url("/fonts/print/inter-400.woff") format("woff");
+  font-family: "General Sans Print";
+  src: url("/fonts/print/general-sans-400.woff") format("woff");
   font-weight: 400;
 }
 @font-face {
-  font-family: "Inter Print";
-  src: url("/fonts/print/inter-600.woff") format("woff");
+  font-family: "General Sans Print";
+  src: url("/fonts/print/general-sans-500.woff") format("woff");
+  font-weight: 500;
+}
+@font-face {
+  font-family: "General Sans Print";
+  src: url("/fonts/print/general-sans-600.woff") format("woff");
   font-weight: 600;
 }
 @font-face {
-  font-family: "Inter Print";
-  src: url("/fonts/print/inter-700.woff") format("woff");
+  font-family: "General Sans Print";
+  src: url("/fonts/print/general-sans-700.woff") format("woff");
   font-weight: 700;
 }
 @font-face {
-  font-family: "Host Grotesk Print";
-  src: url("/fonts/print/host-grotesk-600.woff") format("woff");
+  font-family: "Switzer Print";
+  src: url("/fonts/print/switzer-600.woff") format("woff");
   font-weight: 600;
 }
 @font-face {
-  font-family: "Host Grotesk Print";
-  src: url("/fonts/print/host-grotesk-700.woff") format("woff");
+  font-family: "Switzer Print";
+  src: url("/fonts/print/switzer-700.woff") format("woff");
   font-weight: 700;
-}
-@font-face {
-  font-family: "Geist Mono Print";
-  src: url("/fonts/print/geist-mono-400.woff") format("woff");
-  font-weight: 400;
 }
 
 .print-doc {
-  --font-inter: "Inter Print";
-  --font-host-grotesk: "Host Grotesk Print";
-  --font-geist-mono: "Geist Mono Print";
+  --font-body: "General Sans Print";
+  --font-display: "Switzer Print";
   --cv-ink: #2d2d2c;
   --cv-coral: #eb5362;
   --cv-coral-soft: #fbe1e3;
   --cv-paper: #f2f1ef;
   --cv-butter: #f7e9a6;
   --cv-muted: #6d6f71;
-  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
   color: var(--cv-ink);
   -webkit-print-color-adjust: exact;
   print-color-adjust: exact;
@@ -937,14 +934,14 @@ html[data-intro="play"] .intro {
   padding: 0.6mm 2.6mm;
   border-radius: 1.6mm;
   background: var(--cv-butter);
-  font-family: var(--font-host-grotesk), var(--font-inter), sans-serif;
+  font-family: var(--font-display), var(--font-body), sans-serif;
   font-size: 11pt;
   font-weight: 600;
 }
 
 .cv-name {
   margin-top: 1.5mm;
-  font-family: var(--font-host-grotesk), var(--font-inter), sans-serif;
+  font-family: var(--font-display), var(--font-body), sans-serif;
   font-size: 27pt;
   font-weight: 700;
   line-height: 1;
@@ -958,7 +955,7 @@ html[data-intro="play"] .intro {
   border-radius: 999px;
   background: var(--cv-coral);
   color: #ffffff;
-  font-family: var(--font-host-grotesk), var(--font-inter), sans-serif;
+  font-family: var(--font-display), var(--font-body), sans-serif;
   font-size: 12.5pt;
   font-weight: 700;
 }
@@ -1030,7 +1027,7 @@ html[data-intro="play"] .intro {
   border-radius: 999px;
   background: #ffffff;
   color: var(--cv-ink);
-  font-family: var(--font-host-grotesk), var(--font-inter), sans-serif;
+  font-family: var(--font-display), var(--font-body), sans-serif;
   font-size: 11pt;
   font-weight: 700;
   break-after: avoid;
@@ -1060,7 +1057,7 @@ html[data-intro="play"] .intro {
 }
 
 .cv-date {
-  font-family: var(--font-host-grotesk), var(--font-inter), sans-serif;
+  font-family: var(--font-display), var(--font-body), sans-serif;
   font-size: 9.6pt;
   font-weight: 700;
   line-height: 1.2;
@@ -1106,7 +1103,7 @@ html[data-intro="play"] .intro {
   display: inline-block;
   padding: 0.8mm 2.6mm;
   border-radius: 999px;
-  font-family: var(--font-host-grotesk), var(--font-inter), sans-serif;
+  font-family: var(--font-display), var(--font-body), sans-serif;
   font-size: 7.8pt;
   font-weight: 700;
   line-height: 1.2;
@@ -1195,7 +1192,7 @@ html[data-intro="play"] .intro {
   padding: 2mm 4.5mm;
   border-radius: 3mm;
   background: var(--cv-butter);
-  font-family: var(--font-host-grotesk), var(--font-inter), sans-serif;
+  font-family: var(--font-display), var(--font-body), sans-serif;
   font-size: 11pt;
   font-weight: 700;
 }
@@ -1204,7 +1201,7 @@ html[data-intro="play"] .intro {
   display: flex;
   align-items: flex-end;
   gap: 2mm;
-  font-family: var(--font-host-grotesk), var(--font-inter), sans-serif;
+  font-family: var(--font-display), var(--font-body), sans-serif;
   font-size: 13pt;
   font-weight: 700;
   font-style: italic;
@@ -1220,7 +1217,7 @@ html[data-intro="play"] .intro {
 .deck-board {
   width: 2048px;
   height: 1449px;
-  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
 }
 
 /* Nothing may push the document sideways. Note: clip, not hidden. hidden

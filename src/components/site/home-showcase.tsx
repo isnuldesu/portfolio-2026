@@ -190,16 +190,16 @@ export function HomeShowcase({
             <div key={current.slug} className="blur-swap">
               <dl className="space-y-5">
                 <div>
-                  <dt className="label-mono text-muted-foreground">{labels.role}</dt>
+                  <dt className="label-text text-muted-foreground">{labels.role}</dt>
                   <dd className="mt-1 font-medium">{current.role}</dd>
                 </div>
                 <div>
-                  <dt className="label-mono text-muted-foreground">{labels.year}</dt>
+                  <dt className="label-text text-muted-foreground">{labels.year}</dt>
                   <dd className="mt-1 font-medium">{current.year}</dd>
                 </div>
                 {current.result ? (
                   <div>
-                    <dt className="label-mono text-muted-foreground">{labels.result}</dt>
+                    <dt className="label-text text-muted-foreground">{labels.result}</dt>
                     <dd className="mt-1 max-w-[30ch] font-medium">{current.result}</dd>
                   </div>
                 ) : null}
@@ -215,12 +215,12 @@ export function HomeShowcase({
             </div>
 
             <div>
-              <p className="label-mono text-muted-foreground">{labels.selected}</p>
+              <p className="label-text text-muted-foreground">{labels.selected}</p>
               <p className="mt-2 flex items-start gap-2 leading-none">
                 <span key={active} className="blur-swap font-display text-[clamp(5rem,9vw,9rem)] font-bold tabular-nums">
                   {pad(active + 1)}
                 </span>
-                <span className="label-mono mt-3 text-muted-foreground">/{pad(items.length)}</span>
+                <span className="label-text mt-3 text-muted-foreground">/{pad(items.length)}</span>
               </p>
             </div>
           </div>
@@ -281,7 +281,7 @@ export function HomeShowcase({
                     className="flex h-full w-full flex-col justify-center text-left outline-none transition-transform duration-300 hover:translate-x-1.5 focus-visible:underline motion-reduce:transition-none"
                   >
                     <span className="font-display text-[1.75rem] font-bold leading-tight">{item.title}</span>
-                    <span className="label-mono text-muted-foreground">{item.discipline}</span>
+                    <span className="label-text text-muted-foreground">{item.discipline}</span>
                   </button>
                 </li>
               ))}

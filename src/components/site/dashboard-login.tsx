@@ -28,7 +28,7 @@ export function DashboardLogin() {
 
   return (
     <form onSubmit={handleSubmit} className="max-w-sm">
-      <p className="label-mono text-muted-foreground">Dashboard</p>
+      <p className="label-text text-muted-foreground">Dashboard</p>
       <h1 className="font-display mt-3 text-3xl font-bold">Locked</h1>
 
       <label htmlFor="password" className="mt-8 block text-sm font-medium">

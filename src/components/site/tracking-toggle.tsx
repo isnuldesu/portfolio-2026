@@ -39,7 +39,7 @@ export function TrackingToggle() {
       className="rule-left mt-12"
       style={{ "--rule": "var(--teal)" } as React.CSSProperties}
     >
-      <p className="label-mono text-muted-foreground">Your own visits</p>
+      <p className="label-text text-muted-foreground">Your own visits</p>
       <p className="mt-2 max-w-[60ch] text-sm text-muted-foreground">
         {optedOut
           ? "This browser is not being counted."

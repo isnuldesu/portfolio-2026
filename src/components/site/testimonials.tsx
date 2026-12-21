@@ -18,7 +18,7 @@ export function Testimonials() {
   return (
     <PageSheet>
       <section>
-      <p className="label-mono text-muted-foreground">{t(ui.testimonials.eyebrow, locale)}</p>
+      <p className="label-text text-muted-foreground">{t(ui.testimonials.eyebrow, locale)}</p>
       <h2 className="font-display mt-3 max-w-[24ch] text-3xl font-medium tracking-tight md:text-5xl">
         {t(ui.testimonials.heading, locale)}
       </h2>

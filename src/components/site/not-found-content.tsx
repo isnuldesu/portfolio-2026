@@ -31,7 +31,7 @@ export function NotFoundContent() {
   return (
     <div className="mx-auto grid min-h-[calc(100dvh-4rem)] w-full max-w-[76rem] items-center gap-10 px-5 py-16 sm:px-8 md:grid-cols-12">
       <div className="md:col-span-7">
-        <p className="label-mono text-muted-foreground">{t(ui.notFound.code, locale)}</p>
+        <p className="label-text text-muted-foreground">{t(ui.notFound.code, locale)}</p>
         <h1 className="font-display mt-3 max-w-[18ch] text-4xl font-bold md:text-6xl">
           {t(ui.notFound.heading, locale)}
         </h1>

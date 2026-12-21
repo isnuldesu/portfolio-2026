@@ -145,7 +145,7 @@ export function CaseReel({ entries, title }: { entries: ReelEntry[]; title: stri
             if (entry.kind === "text") {
               return (
                 <m.li key={`text-${index}`} {...(reduceMotion ? {} : reveal)} className="max-w-[44rem] rounded-2xl bg-muted p-6 md:p-8">
-                  <p className="label-mono text-muted-foreground">{entry.label}</p>
+                  <p className="label-text text-muted-foreground">{entry.label}</p>
                   {entry.heading ? (
                     <h2 className="font-display mt-3 text-2xl font-bold leading-tight text-balance md:text-3xl">{entry.heading}</h2>
                   ) : null}
@@ -191,7 +191,7 @@ export function CaseReel({ entries, title }: { entries: ReelEntry[]; title: stri
                   </div>
                   {entry.caption ? (
                     <figcaption className="mt-3 flex gap-3 text-sm text-muted-foreground">
-                      <span className="label-mono shrink-0">{String(current + 1).padStart(2, "0")}</span>
+                      <span className="label-text shrink-0">{String(current + 1).padStart(2, "0")}</span>
                       {entry.caption}
                     </figcaption>
                   ) : null}

@@ -42,7 +42,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
       <div className="flex flex-1 flex-col">
         <section className="mx-auto grid w-full max-w-[90rem] gap-6 px-5 pb-10 pt-14 sm:px-8 md:grid-cols-12 md:pb-16 md:pt-20">
           <div className="md:col-span-3">
-            <p className="label-mono text-muted-foreground">{person.role}</p>
+            <p className="label-text text-muted-foreground">{person.role}</p>
           </div>
           <h1 className="font-display text-balance text-[clamp(2rem,4.2vw,4rem)] font-bold leading-[1.05] md:col-span-9">
             {t(person.intro, locale)}

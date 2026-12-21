@@ -182,7 +182,7 @@ export default async function DeckBoard({ params }: PageProps<"/print/deck/[id]"
       <main className="deck-board relative overflow-hidden" style={{ background: deck.tint }}>
         <Pattern icons={deck.icons} color={deck.brand} />
         <Pill deck={deck} label={study.title} />
-        <h1 className="absolute left-10 top-[104px] max-w-[1180px] text-[54px] font-bold leading-[1.08] tracking-[-0.02em] text-[#2d2d2c]" style={{ fontFamily: "var(--font-host-grotesk)" }}>
+        <h1 className="absolute left-10 top-[104px] max-w-[1180px] text-[54px] font-bold leading-[1.08] tracking-[-0.02em] text-[#2d2d2c]" style={{ fontFamily: "var(--font-display)" }}>
           {t(item.caption, "en")}
         </h1>
         <Browser src={screen} className="bottom-[-40px] left-1/2 h-[1110px] w-[1640px] -translate-x-1/2" />
@@ -196,13 +196,13 @@ export default async function DeckBoard({ params }: PageProps<"/print/deck/[id]"
       <Pattern icons={deck.icons} color={deck.brand} />
       <Pill deck={deck} label={`${deck.kind} | ${study.title}`} />
 
-      <p className="absolute left-14 top-[150px] text-[108px] font-extrabold leading-none tracking-[-0.04em]" style={{ color: deck.brand, fontFamily: "var(--font-host-grotesk)" }}>
+      <p className="absolute left-14 top-[150px] text-[108px] font-extrabold leading-none tracking-[-0.04em]" style={{ color: deck.brand, fontFamily: "var(--font-display)" }}>
         {deck.wordmark}
       </p>
 
       <div className="absolute right-12 top-10 max-w-[760px] text-right">
         <p className="text-[34px] font-semibold text-[#2d2d2c]">{study.year}</p>
-        <p className="text-[78px] font-extrabold leading-[1.02] tracking-[-0.03em]" style={{ color: deck.brand, fontFamily: "var(--font-host-grotesk)" }}>
+        <p className="text-[78px] font-extrabold leading-[1.02] tracking-[-0.03em]" style={{ color: deck.brand, fontFamily: "var(--font-display)" }}>
           {study.title}
         </p>
         {domain ? <p className="mt-1 text-[24px] text-[#6d6f71]">{domain}</p> : null}

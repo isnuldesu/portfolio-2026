@@ -22,7 +22,7 @@ export function Experience() {
 
   return (
     <section id="experience" className="">
-      <p className="label-mono text-muted-foreground">
+      <p className="label-text text-muted-foreground">
         {t(ui.experience.eyebrow, locale)}
       </p>
       <h2 className="font-display mt-3 max-w-[24ch] text-3xl font-medium tracking-tight md:text-5xl">
@@ -66,7 +66,7 @@ export function Experience() {
           className="rule-left"
           style={{ "--rule": accentAt(1) } as React.CSSProperties}
         >
-          <p className="label-mono text-muted-foreground">
+          <p className="label-text text-muted-foreground">
             {t(ui.experience.software, locale)}
           </p>
           <ul className="mt-3 space-y-1.5 text-sm text-foreground/80">
@@ -80,7 +80,7 @@ export function Experience() {
           className="rule-left"
           style={{ "--rule": accentAt(0) } as React.CSSProperties}
         >
-          <p className="label-mono text-muted-foreground">
+          <p className="label-text text-muted-foreground">
             {t(ui.experience.expertise, locale)}
           </p>
           <ul className="mt-3 space-y-1.5 text-sm text-foreground/80">
@@ -94,14 +94,14 @@ export function Experience() {
           className="rule-left"
           style={{ "--rule": accentAt(3) } as React.CSSProperties}
         >
-          <p className="label-mono text-muted-foreground">
+          <p className="label-text text-muted-foreground">
             {t(ui.experience.education, locale)}
           </p>
           <p className="mt-3 text-sm text-foreground/80">
             {t(education.programme, locale)}
           </p>
           <p className="mt-1 text-sm text-muted-foreground">{education.school}</p>
-          <p className="mt-1 font-mono text-xs text-muted-foreground">
+          <p className="mt-1 text-xs text-muted-foreground">
             {education.graduated}
           </p>
         </div>

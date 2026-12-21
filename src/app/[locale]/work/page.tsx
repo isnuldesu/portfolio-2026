@@ -74,7 +74,7 @@ function ProjectCard({
           </span>
           <div className="min-w-0">
             <p className="truncate font-medium">{t(study.client, locale)}</p>
-            <p className="sq-mono text-muted-foreground">{study.year}</p>
+            <p className="sq-label text-muted-foreground">{study.year}</p>
           </div>
         </div>
 
@@ -116,7 +116,7 @@ export default async function WorkIndex({ params }: PageProps<"/[locale]/work">)
       <div className="mx-auto w-full max-w-[76rem] px-5 pb-24 pt-16 sm:px-8 md:pt-24">
         <header className="grid gap-8 md:grid-cols-12 md:items-end">
           <div className="md:col-span-8">
-            <p className="sq-mono text-muted-foreground">{t(ui.work.indexEyebrow, locale)}</p>
+            <p className="sq-label text-muted-foreground">{t(ui.work.indexEyebrow, locale)}</p>
             <h1 className="sq-h1 mt-3">{t(ui.work.indexHeading, locale)}</h1>
             <p className="sq-body mt-4 max-w-[52ch]">{t(person.tagline, locale)}</p>
           </div>
@@ -134,7 +134,7 @@ export default async function WorkIndex({ params }: PageProps<"/[locale]/work">)
                   className="press inline-flex h-10 items-center gap-2 rounded-full bg-secondary px-4 text-sm font-medium outline-none transition-colors hover:bg-primary hover:text-primary-foreground focus-visible:ring-3 focus-visible:ring-ring"
                 >
                   {t(ui.work[group.label], locale)}
-                  <span className="sq-mono opacity-60">{count}</span>
+                  <span className="sq-label opacity-60">{count}</span>
                 </a>
               );
             })}
@@ -149,7 +149,7 @@ export default async function WorkIndex({ params }: PageProps<"/[locale]/work">)
             <section key={group.key} id={group.key} className="mt-20 scroll-mt-24">
               <div className="flex items-baseline justify-between border-b border-border pb-4">
                 <h2 className="sq-h3">{t(ui.work[group.label], locale)}</h2>
-                <span className="sq-mono text-muted-foreground">
+                <span className="sq-label text-muted-foreground">
                   {String(studies.length).padStart(2, "0")}
                 </span>
               </div>

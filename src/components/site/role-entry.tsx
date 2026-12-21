@@ -26,7 +26,7 @@ export function RoleEntry({
       style={{ "--rule": accent } as React.CSSProperties}
     >
       <div>
-        <p className="label-mono text-foreground">
+        <p className="label-text text-foreground">
           {role.period || t(ui.experience.notRecorded, locale)}
         </p>
         <p className="mt-2 text-sm text-muted-foreground">
@@ -44,7 +44,7 @@ export function RoleEntry({
         </p>
 
         {role.brands?.length ? (
-          <p className="label-mono mt-4 text-muted-foreground">
+          <p className="label-text mt-4 text-muted-foreground">
             {role.brands.join(" / ")}
           </p>
         ) : null}
@@ -67,7 +67,7 @@ export function RoleEntry({
 
         {detail && role.scope?.length ? (
           <div className="mt-8">
-            <p className="label-mono text-muted-foreground">
+            <p className="label-text text-muted-foreground">
               {t(ui.experience.scope, locale)}
             </p>
             <div className="mt-4 space-y-6">
@@ -97,7 +97,7 @@ export function RoleEntry({
 
         {detail && role.dayToDay?.length ? (
           <div className="mt-8">
-            <p className="label-mono text-muted-foreground">
+            <p className="label-text text-muted-foreground">
               {t(ui.experience.dayToDay, locale)}
             </p>
             <ul className="mt-3 space-y-2">

@@ -138,7 +138,7 @@ export default async function CaseStudyPage({
                 {t(ui.caseStudy.back, locale)}
               </Link>
 
-              <p className="label-mono mt-8 text-muted-foreground">
+              <p className="label-text mt-8 text-muted-foreground">
                 {pad(number)} / {t(study.discipline, locale).toUpperCase()}
               </p>
               <h1 className="font-display mt-2 text-3xl font-bold leading-tight lg:hidden">{study.title}</h1>
@@ -189,7 +189,7 @@ export default async function CaseStudyPage({
               ) : null}
             </div>
 
-            <p className="label-mono mt-8 hidden text-muted-foreground lg:block">
+            <p className="label-text mt-8 hidden text-muted-foreground lg:block">
               {t(ui.caseStudy.scroll, locale)}
             </p>
           </aside>
@@ -201,7 +201,7 @@ export default async function CaseStudyPage({
           <section className="grid gap-3 md:grid-cols-2 lg:ml-[19rem] lg:mr-[7.5rem]">
             {study.typefaces ? (
               <div className="rounded-2xl bg-muted p-6">
-                <h3 className="label-mono text-muted-foreground">{t(ui.caseStudy.typography, locale)}</h3>
+                <h3 className="label-text text-muted-foreground">{t(ui.caseStudy.typography, locale)}</h3>
                 <ul className="mt-4 space-y-1">
                   {study.typefaces.map((face) => (
                     <li key={t(face, "en")} className="text-xl font-semibold tracking-tight">
@@ -213,13 +213,13 @@ export default async function CaseStudyPage({
             ) : null}
             {study.palette ? (
               <div className="rounded-2xl bg-muted p-6">
-                <h3 className="label-mono text-muted-foreground">{t(ui.caseStudy.palette, locale)}</h3>
+                <h3 className="label-text text-muted-foreground">{t(ui.caseStudy.palette, locale)}</h3>
                 <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
                   {study.palette.map((swatch) => (
                     <li key={swatch.hex + swatch.name}>
                       <span className="block h-14 w-full rounded-[10px]" style={{ background: swatch.hex }} />
                       <span className="mt-2 block text-xs font-medium">{swatch.name}</span>
-                      <span className="label-mono block text-muted-foreground">{swatch.hex}</span>
+                      <span className="label-text block text-muted-foreground">{swatch.hex}</span>
                     </li>
                   ))}
                 </ul>

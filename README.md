@@ -30,7 +30,7 @@ Put these in `.env.local`. Without the Supabase keys the site still runs: the co
 
 - Next.js 16.4 (App Router), React 19, Tailwind 4
 - shadcn components in `src/components/ui/`, restyled after the Square dashboard (pill buttons, flat fills, hairlines). The palette is the 2026 CV: ink `#2d2d2c`, coral accent
-- Fonts: Inter (text), Host Grotesk (headings), Geist Mono (labels), loaded in `src/app/site-fonts.ts`
+- Fonts: General Sans (text and labels), Switzer (headings), no monospace, loaded in `src/app/site-fonts.ts`
 - Motion stack after huyml.co (Framer, GSAP, Three.js): `lenis` smooth scroll, `gsap` as the clock and easing for the home showcase, `three` for its WebGL cover stack, `motion` for reveals in case studies. Phosphor icons
 - Interface sound (`src/lib/sound.ts`), off until the visitor turns it on. Samples in `public/sfx/` are from Kenney Interface Sounds, CC0
 - Supabase for messages and page views, Vercel Analytics

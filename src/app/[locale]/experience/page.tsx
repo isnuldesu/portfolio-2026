@@ -49,7 +49,7 @@ export default async function ExperiencePage({
           {t(ui.caseStudy.back, locale)}
         </Link>
 
-        <p className="label-mono mt-10 text-muted-foreground">
+        <p className="label-text mt-10 text-muted-foreground">
           {t(ui.experience.allEyebrow, locale)}
         </p>
         <h1 className="font-display mt-3 text-4xl font-bold md:text-6xl">
@@ -88,7 +88,7 @@ export default async function ExperiencePage({
       <PageSheet>
         <div className="grid gap-3 md:grid-cols-3">
           <div className="rule-left" style={{ "--rule": accentAt(1) } as React.CSSProperties}>
-            <p className="label-mono text-muted-foreground">
+            <p className="label-text text-muted-foreground">
               {t(ui.experience.software, locale)}
             </p>
             <ul className="mt-3 space-y-1.5 text-sm text-foreground/80">
@@ -99,7 +99,7 @@ export default async function ExperiencePage({
           </div>
 
           <div className="rule-left" style={{ "--rule": accentAt(0) } as React.CSSProperties}>
-            <p className="label-mono text-muted-foreground">
+            <p className="label-text text-muted-foreground">
               {t(ui.experience.expertise, locale)}
             </p>
             <ul className="mt-3 space-y-1.5 text-sm text-foreground/80">
@@ -110,14 +110,14 @@ export default async function ExperiencePage({
           </div>
 
           <div className="rule-left" style={{ "--rule": accentAt(3) } as React.CSSProperties}>
-            <p className="label-mono text-muted-foreground">
+            <p className="label-text text-muted-foreground">
               {t(ui.experience.education, locale)}
             </p>
             <p className="mt-3 text-sm text-foreground/80">
               {t(education.programme, locale)}
             </p>
             <p className="mt-1 text-sm text-muted-foreground">{education.school}</p>
-            <p className="label-mono mt-1 text-muted-foreground">{education.graduated}</p>
+            <p className="label-text mt-1 text-muted-foreground">{education.graduated}</p>
           </div>
         </div>
       </PageSheet>
