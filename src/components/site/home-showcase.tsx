@@ -186,7 +186,7 @@ export function HomeShowcase({
       >
         <div className="sticky top-16 mx-auto grid h-[calc(100dvh-4rem)] w-full max-w-[90rem] grid-cols-12 gap-8 px-8 py-8">
           {/* Meta. Re-keyed on every change so it blurs back in rather than cutting. */}
-          <div className="col-span-3 flex flex-col justify-between">
+          <div className="glass col-span-3 flex flex-col justify-between rounded-2xl p-6">
             <div key={current.slug} className="blur-swap">
               <dl className="space-y-5">
                 <div>
@@ -207,7 +207,7 @@ export function HomeShowcase({
               <p className="mt-6 line-clamp-3 max-w-[34ch] text-sm text-muted-foreground">{current.teaser}</p>
               <Link
                 href={`/${locale}/work/${current.slug}`}
-                className="press mt-5 inline-flex h-10 items-center gap-2 rounded-full bg-primary px-4 text-sm font-medium text-primary-foreground outline-none hover:opacity-85 focus-visible:ring-3 focus-visible:ring-ring"
+                className="press ink-raised mt-5 inline-flex h-10 items-center gap-2 rounded-full bg-primary px-4 text-sm font-medium text-primary-foreground outline-none hover:opacity-85 focus-visible:ring-3 focus-visible:ring-ring"
               >
                 {labels.view}
                 <ArrowRight className="size-4" />
@@ -270,8 +270,9 @@ export function HomeShowcase({
           </div>
 
           {/* Index: positions and fades are written every frame from the eased position. */}
-          <div className="relative col-span-4 overflow-hidden [mask-image:linear-gradient(transparent,black_25%,black_75%,transparent)]">
-            <ol ref={listRef} className="absolute inset-x-0 top-1/2 will-change-transform">
+          <div className="glass relative col-span-4 overflow-hidden rounded-2xl">
+            <div className="absolute inset-0 [mask-image:linear-gradient(transparent,black_25%,black_75%,transparent)]">
+            <ol ref={listRef} className="absolute inset-x-0 top-1/2 px-7 will-change-transform">
               {items.map((item, index) => (
                 <li key={item.slug} style={{ height: ROW }}>
                   <button
@@ -286,20 +287,21 @@ export function HomeShowcase({
                 </li>
               ))}
             </ol>
+            </div>
           </div>
         </div>
       </section>
 
       {/* Mobile: plain stack */}
-      <section aria-label={labels.selected} className="space-y-12 px-5 py-12 md:hidden">
+      <section aria-label={labels.selected} className="space-y-6 px-5 py-12 md:hidden">
         {items.map((item, index) => (
-          <Link key={item.slug} href={`/${locale}/work/${item.slug}`} className="block outline-none">
-            <ProjectVisual cover={item.cover} screen={item.screen} sizes="100vw" className="aspect-[4/3]" />
-            <p className="label-mono mt-4 text-muted-foreground">
+          <Link key={item.slug} href={`/${locale}/work/${item.slug}`} className="glass block rounded-2xl p-3 outline-none focus-visible:ring-3 focus-visible:ring-ring">
+            <ProjectVisual cover={item.cover} screen={item.screen} sizes="100vw" className="aspect-[4/3] overflow-hidden rounded-2xl" />
+            <p className="label-text mt-4 px-2 text-muted-foreground">
               {pad(index + 1)} / {item.discipline}
             </p>
-            <p className="font-display mt-1 text-2xl font-bold">{item.title}</p>
-            <p className="mt-1 text-muted-foreground">{item.teaser}</p>
+            <p className="font-display mt-1 px-2 text-2xl font-bold">{item.title}</p>
+            <p className="mt-1 px-2 pb-2 text-muted-foreground">{item.teaser}</p>
           </Link>
         ))}
       </section>

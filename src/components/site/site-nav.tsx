@@ -38,8 +38,9 @@ export function SiteNav() {
       <header
         className={cn(
           "sticky top-0 z-50 h-16 w-full border-b border-border transition-colors duration-300",
+          "backdrop-blur-md",
           scrolled
-            ? "bg-[color-mix(in_oklab,var(--sheet)_88%,transparent)] backdrop-blur-md"
+            ? "bg-[color-mix(in_oklab,var(--sheet)_82%,transparent)]"
             : "bg-[var(--sheet)]",
         )}
       >

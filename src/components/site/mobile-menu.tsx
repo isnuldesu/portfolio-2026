@@ -26,7 +26,7 @@ export function MobileMenu() {
     <Dialog.Root>
       <Dialog.Trigger
         aria-label={label}
-        className="press group flex size-10 shrink-0 items-center justify-center rounded-full bg-muted text-foreground outline-none focus-visible:ring-3 focus-visible:ring-ring/50 xl:hidden"
+        className="press group flex size-10 shrink-0 items-center justify-center rounded-full glass text-foreground outline-none focus-visible:ring-3 focus-visible:ring-ring/50 xl:hidden"
       >
         <List className="size-5 group-data-[state=open]:hidden" />
         <X className="hidden size-5 group-data-[state=open]:block" />
@@ -41,7 +41,7 @@ export function MobileMenu() {
             // closing here and reopening on the same click.
             if ((event.target as HTMLElement).closest("header")) event.preventDefault();
           }}
-          className="fixed inset-x-0 top-16 z-40 border-b border-border bg-[var(--sheet)] px-5 pt-6 pb-8 outline-none data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:slide-out-to-top-2 data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=open]:slide-in-from-top-2 sm:px-8 xl:hidden"
+          className="fixed inset-x-0 top-16 z-40 border-b border-border bg-[color-mix(in_oklab,var(--sheet)_82%,transparent)] backdrop-blur-2xl backdrop-saturate-150 px-5 pt-6 pb-8 outline-none data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:slide-out-to-top-2 data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=open]:slide-in-from-top-2 sm:px-8 xl:hidden"
         >
           <Dialog.Title className="sr-only">{label}</Dialog.Title>
           <Dialog.Description className="sr-only">{label}</Dialog.Description>
@@ -73,7 +73,7 @@ export function MobileMenu() {
             <a
               href={`/downloads/muhammad-isnul-resume-2026-${locale}.pdf`}
               download
-              className="press inline-flex h-12 items-center justify-center gap-1.5 rounded-full bg-muted px-4 text-sm font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring"
+              className="press inline-flex h-12 items-center justify-center gap-1.5 rounded-full glass px-4 text-sm font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring"
             >
               {t(ui.reach.resume, locale)}
               <ArrowDown className="size-4" />

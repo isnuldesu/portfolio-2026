@@ -92,7 +92,7 @@ export function Contact() {
         <p className="label-text mt-14 text-muted-foreground">{t(ui.reach.brief, locale)}</p>
 
         {status === "sent" ? (
-          <div className="mt-10 rounded-2xl bg-muted p-8 text-center">
+          <div className="mt-10 glass rounded-2xl p-8 text-center">
             <Mascot className="mx-auto mb-6 h-auto w-full max-w-[6rem]" expression="laugh" />
             <p className="text-lg font-medium text-foreground">
               {t(ui.form.successTitle, locale)}
@@ -101,7 +101,7 @@ export function Contact() {
               {t(ui.form.successBody, locale)}
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <Button asChild variant="sq-secondary" size="sq-sm" className="bg-background">
+              <Button asChild variant="sq-secondary" size="sq-sm">
                 <a
                   href={t(whatsappCta.href, locale)}
                   target="_blank"

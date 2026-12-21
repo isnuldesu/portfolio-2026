@@ -13,7 +13,7 @@ export function LocaleSwitcher() {
   const pathname = usePathname();
 
   return (
-    <div className="flex h-10 items-center gap-0.5 rounded-full bg-muted p-1">
+    <div className="flex h-10 items-center gap-0.5 rounded-full glass p-1">
       {locales.map((locale) => {
         const meta = localeMeta[locale];
         const rest = pathname.replace(/^\/(id|en)/, "") || "";
@@ -28,7 +28,7 @@ export function LocaleSwitcher() {
             className={cn(
               "flex h-full items-center gap-1.5 rounded-full px-3 text-xs font-medium outline-none transition-colors focus-visible:ring-3 focus-visible:ring-ring/50",
               active
-                ? "bg-background text-foreground"
+                ? "bg-background text-foreground shadow-sm"
                 : "text-muted-foreground hover:text-foreground",
             )}
           >

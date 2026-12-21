@@ -21,9 +21,9 @@ const buttonVariants = cva(
         link: "text-primary underline-offset-4 hover:underline",
         // Square Market ranks. Pill, flat, no border.
         "sq-primary":
-          "rounded-full bg-primary text-primary-foreground hover:bg-primary/85",
+          "ink-raised rounded-full bg-primary text-primary-foreground hover:bg-primary/85",
         "sq-secondary":
-          "rounded-full bg-secondary text-secondary-foreground hover:bg-[color-mix(in_oklch,var(--secondary),var(--foreground)_6%)]",
+          "glass rounded-full text-secondary-foreground",
         "sq-tertiary":
           "rounded-full bg-transparent text-foreground underline underline-offset-4 hover:bg-muted hover:no-underline",
       },

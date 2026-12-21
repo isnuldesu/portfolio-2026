@@ -215,7 +215,8 @@ html {
 /* Small labels: the body face, told apart by size, weight and tracking. */
 .label-text {
   font-size: 0.75rem;
-  letter-spacing: 0.06em;
+  font-weight: 500;
+  letter-spacing: 0.04em;
 }
 
 /* A flat filled panel, Square's card: no border, no shadow. */
@@ -1226,4 +1227,61 @@ html[data-intro="play"] .intro {
 html,
 body {
   overflow-x: clip;
+}
+
+/* ---------------------------------------------------------------------------
+   Frosted UI, as Whop ships it. Read off frosted-ui's own card: a solid panel,
+   a 1px hairline drawn as inset alpha-gray (gray-a5, gray-a7 on hover), one
+   1px 2px shadow, and nothing else. Translucency is kept for the things that
+   float over content (nav, menus); panels do not blur, glow or tint.
+--------------------------------------------------------------------------- */
+
+:root {
+  --glass-fill: #ffffff;
+  --glass-fill-hover: #ffffff;
+  --glass-fill-strong: #ffffff;
+  --glass-edge: rgb(0 0 0 / 0.12);
+  --glass-edge-hover: rgb(0 0 0 / 0.19);
+  --glass-shadow: 0 1px 2px rgb(0 0 0 / 0.05);
+  --panel-radius: 16px;
+}
+
+.dark {
+  --glass-fill: oklch(0.2 0.004 285);
+  --glass-fill-hover: oklch(0.22 0.004 285);
+  --glass-fill-strong: oklch(0.2 0.004 285);
+  --glass-edge: rgb(255 255 255 / 0.1);
+  --glass-edge-hover: rgb(255 255 255 / 0.2);
+  --glass-shadow: none;
+}
+
+.glass,
+.surface,
+.rule-left,
+.theme-square .sq-frame,
+.theme-square .sq-tile {
+  background: var(--glass-fill);
+  box-shadow: inset 0 0 0 1px var(--glass-edge), var(--glass-shadow);
+}
+
+.surface,
+.rule-left {
+  border-radius: var(--panel-radius);
+}
+
+/* Interactive panels darken their hairline, the way Frosted UI cards do. */
+a.glass,
+button.glass,
+.glass-hover {
+  transition: box-shadow 200ms var(--ease-out), transform 180ms var(--ease-press);
+}
+a.glass:hover,
+button.glass:hover,
+.glass-hover:hover {
+  box-shadow: inset 0 0 0 1px var(--glass-edge-hover), var(--glass-shadow);
+}
+
+/* Filled ink buttons stay flat. */
+.ink-raised {
+  box-shadow: none;
 }
