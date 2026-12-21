@@ -25,9 +25,11 @@ Perlu kamu jawab:
 
 ## SAMASE
 
-Sumber: `samase-sports-club/12 - Marketing Strategy 2026` (Executive Summary, tabel "Ditinggalkan vs Dipilih", Budget & KPIs).
-- Lima keputusan dengan alasan dan yang ditolak, brief dan reframe, peran, dua kegagalan.
-- Kosong: dampak. Vault hanya berisi target (435 Founding Member, CPM sekitar Rp299 ribu) yang ditandai estimasi kerja. Daily note dan pipeline kanban masih template kosong.
+Sumber: `samase-sports-club/12 - Marketing Strategy 2026` (Executive Summary, tabel "Ditinggalkan vs Dipilih", Budget & KPIs) dan `16 - Marketing Tools/Serah Terima 2026-08-17` (berita acara).
+- Lima keputusan dengan alasan dan yang ditolak, brief dan reframe, peran.
+- Dampak: tiga butir berlabel "pengamatan" dengan sumbernya: landing page live, back office dipakai tim, dan serah terima tertulis (33 akun dan layanan, owner dari satu jadi empat).
+- Empat kegagalan, dua terakhir dari berita acara: semua operasi lewat satu akun bersama, dan pencadangan basis data yang tidak berjalan.
+- Masih kosong: angka bisnis. Vault hanya berisi target 435 Founding Member (estimasi kerja). Pipeline kanban dan daily note masih template kosong.
 
 Perlu kamu jawab:
 1. Berapa Founding Member yang benar-benar terdaftar saat grand opening, dan berapa biaya per member aktual?

@@ -1487,8 +1487,20 @@ export const caseStudies: CaseStudy[] = [
           id: "Anggaran dan KPI masih berupa estimasi kerja. Angka pastinya belum diselaraskan dengan Finance dan Ops sebelum target disusun.",
           en: "The budget and KPIs are still working estimates. The numbers were not aligned with Finance and Ops before the targets were set.",
         },
+        {
+          id: "Sampai hari serah terima, semua operasi harian berjalan lewat satu akun bersama, jadi jejak aktivitas tidak bisa menunjuk orangnya. Enam peran sudah tersedia di sistem, tapi sebagian besar staf belum punya akun sendiri.",
+          en: "Up to the day of handover, all daily operations ran through one shared account, so the activity trail could not point to a person. Six roles already existed in the system, but most staff had no account of their own.",
+        },
+        {
+          id: "Pencadangan basis data mingguan menyala tapi tidak mencadangkan apa pun karena konfigurasinya belum diaktifkan. Saya mencatatnya terbuka di berita acara supaya Finance tahu apa yang harus segera ditangani.",
+          en: "The weekly database backup was running but backed up nothing, because its configuration had never been switched on. I put it plainly in the handover record so Finance knew what to deal with first.",
+        },
       ],
       doDifferently: [
+        {
+          id: "Buat akun per staf dan uji pencadangan sebelum serah terima, bukan mencatatnya sebagai kondisi yang diketahui.",
+          en: "Create a login for each staff member and test the backup before handover, instead of recording them as known conditions.",
+        },
         {
           id: "Selaraskan angka anggaran dengan Finance dan Ops sebelum menyusun target, bukan sesudahnya.",
           en: "Align the budget with Finance and Ops before setting targets, not after.",
@@ -1499,6 +1511,32 @@ export const caseStudies: CaseStudy[] = [
       { id: "Landing page live di samasesportsclub.com, dengan halaman terpisah untuk Fitspace, Physio, dan Padel.", en: "The landing page is live at samasesportsclub.com, with separate pages for Fitspace, Physio, and Padel." },
       { id: "Back office dipakai tim untuk pendaftaran, pipeline lead, agenda, kasir, transaksi, rekonsiliasi, laporan, dan analitik.", en: "The back office runs registration, the lead pipeline, the agenda, cashier, transactions, reconciliation, reporting, and analytics for the team." },
       { id: "Dokumentasi pemakaian ditulis supaya sistemnya bisa diserahkan, bukan bergantung pada saya.", en: "Usage documentation was written so the system could be handed over rather than depend on me." },
+    ],
+    impact: [
+      {
+        kind: "observed",
+        source: { id: "Landing page dan back office", en: "Landing page and back office" },
+        text: {
+          id: "Landing page live di samasesportsclub.com, dengan halaman terpisah untuk Fitspace, Physio, dan Padel.",
+          en: "The landing page is live at samasesportsclub.com, with separate pages for Fitspace, Physio, and Padel.",
+        },
+      },
+      {
+        kind: "observed",
+        source: { id: "Landing page dan back office", en: "Landing page and back office" },
+        text: {
+          id: "Back office dipakai tim untuk pendaftaran, pipeline lead, agenda, kasir, transaksi, rekonsiliasi, laporan, dan analitik.",
+          en: "The back office runs registration, the lead pipeline, the agenda, cashier, transactions, reconciliation, reporting, and analytics for the team.",
+        },
+      },
+      {
+        kind: "observed",
+        source: { id: "Berita acara serah terima, 17 Agustus 2026", en: "Handover record, 17 August 2026" },
+        text: {
+          id: "Sistem diserahkan ke tim Finance SAMASE secara tertulis: 33 akun dan layanan, plus seluruh aset kreatif. Pemegang peran owner naik dari satu jadi empat.",
+          en: "The system was handed to SAMASE's Finance team in writing: 33 accounts and services, plus every creative asset. Owner role holders went from one to four.",
+        },
+      },
     ],
     sections: [
       {
