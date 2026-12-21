@@ -18,8 +18,12 @@ export type GalleryItem = {
 };
 export type CaseSection = { heading: L; body: L; bullets?: L[] };
 
-/** One design decision: the question it answered, the call made, and why. */
-export type Decision = { question: L; chose: L; because: L; rejected?: L };
+/**
+ * One decision: the question it answered, the call made, and why. `by` says
+ * who made the call. It is "me" unless said otherwise, and "team" for
+ * product decisions the design had to work around, so credit stays honest.
+ */
+export type Decision = { question: L; chose: L; because: L; rejected?: L; by?: "me" | "team" };
 
 /** What was owned alone, what was shared, and how big the room was. */
 export type Contribution = { owned: L[]; shared?: L[]; team?: L; influence?: L };

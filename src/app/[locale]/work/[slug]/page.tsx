@@ -141,9 +141,9 @@ export default async function CaseStudyPage({
       label: `${t(c.decision, locale).toUpperCase()} ${pad(i + 1)}`,
       heading: t(decision.question, locale),
       rows: [
-        { term: t(c.chose, locale), text: t(decision.chose, locale) },
+        { term: t(decision.by === "team" ? c.choseTeam : c.chose, locale), text: t(decision.chose, locale) },
         { term: t(c.because, locale), text: t(decision.because, locale) },
-        ...(decision.rejected ? [{ term: t(c.rejected, locale), text: t(decision.rejected, locale) }] : []),
+        ...(decision.rejected ? [{ term: t(decision.by === "team" ? c.rejectedTeam : c.rejected, locale), text: t(decision.rejected, locale) }] : []),
       ],
     }),
   );
