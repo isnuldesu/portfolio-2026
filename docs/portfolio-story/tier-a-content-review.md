@@ -1,46 +1,47 @@
-# Tingkat A: status konten dan pertanyaan yang tersisa
+# Tingkat A: status konten dan hal yang perlu kamu cek
 
-Aturan: hanya fakta. Setiap isian di bawah punya sumber, atau ditandai kosong.
+Aturan: hanya fakta. Setiap isian punya sumber di vault, atau memang dibiarkan kosong.
 Field yang kosong tidak dirender di web.
 
-## Luna POS: sudah terisi (perlu kamu cek sebelum tayang)
+## Luna POS
 
-Sumber: vault `lunapos-second-brain/Projects/WM-Service-Charge/10 - Keputusan.md` dan `experience.ts`.
+Sumber: `lunapos-second-brain/Projects/*` (Service Charge, Split Payment, Hold & Fire, KDS Table View).
+- Lima keputusan, dua kegagalan, peran. Fitur dianggap sudah rilis (arahan kamu).
+- Beberapa aturan di vault ditandai "usulan" yang kamu setujui. Saya hanya memakai yang ditandai permintaan atau pilihan kamu.
+- Ukuran tim belum ada. Angka 1.000+ ke 10.000+ merchant tetap di `results` karena sumbernya belum diketahui.
 
-- `contribution.owned`: dari pernyataan peran yang sudah publik di halaman Experience.
-- `decisions` (3): keputusan #1, #5, #12/#13 di catatan Service Charge. Catatan menyebut keputusan itu permintaan atau pilihan Isnul, dan satu di antaranya catatan dari PM.
-- `reflection`: keputusan #8 lalu #11. Usulan jadwal lintas hari dicabut setelah komentar engineer di Figma. Ditulis apa adanya, dengan "doDifferently" yang saya turunkan dari kejadian itu.
+## TokoClippers
 
-Yang perlu kamu putuskan sebelum tayang:
-1. Fitur Service Charge berstatus **Dalam Review** per 2026-11-11, belum rilis. Boleh dibahas publik sebagai contoh keputusan? Kalau LUNAPOS keberatan, ganti dengan keputusan dari fitur yang sudah rilis (Hold and Fire, Split Payment by Pax, QRIS Tap, KDS Table View; semuanya ada di `Projects/`).
-2. Ukuran tim untuk `contribution.team`: belum ada di catatan mana pun.
-3. Dampak: 1.000+ ke 10.000+ merchant tetap di `results`. Belum saya pindah ke `impact` karena saya tidak tahu sumber angkanya (data internal? dashboard?) dan tidak ada bukti angka itu akibat desain. Kalau mau diberi label `measured` atau `observed`, sebut sumbernya.
+Sumber: `tokoclippers-second-brain` (MOM rapat dev 13 Feb 2026, ADR Phase 1, PRD Phase 2).
+- Empat keputusan ditandai **oleh tim**, bukan kamu: CPM, ubah harga lewat Duplikat, fee dua sisi, leaderboard ditunda. Labelnya di web "Yang diputuskan tim". Alasannya: catatan itu keputusan produk dan UX hasil rapat bersama, bukan keputusan desainmu sendiri.
+- Peran: dokumentasi produk (kamu pemelihara vault). Tim: delapan orang di rapat dev, peran per orang belum terkonfirmasi di catatan.
+- Refleksi: koreksi "Eksklusif" (6 Jun 2026) dan dokumentasi Phase 1 yang direkonstruksi dari staging.
+- Kosong: dampak (hanya staging yang teramati, status produksi tidak diketahui).
 
-## TokoClippers: sengaja dibiarkan kosong
+Perlu kamu jawab:
+1. Keputusan desain mana yang benar-benar kamu pegang (tema oranye, dua beranda, alur penarikan saldo)? Kalau ada, tambahkan sebagai keputusan "saya" lengkap dengan alasannya.
+2. Benar kamu yang menulis kalimat "saya sempat menulis Eksklusif sebagai pilihan layanan"? Catatannya hanya menyebut "versi sebelumnya" dan koreksi dari Asrof, Iqbal, dan kamu.
+3. Sudah rilis ke produksi? Ada angka (clipper aktif, project, nilai transaksi)?
 
-Vault TokoClippers (`Phase 1/Decisions`, ADR-P1-01 sampai 07) adalah **keputusan produk dan engineering** (CPM vs flat reward, escrow, moderation gate, Xendit). Pembuatnya tim dev KredoCode dan product, dan catatan itu menyebut peran tiap orang belum terverifikasi. Menulisnya sebagai keputusan desain kamu akan jadi klaim yang tidak bisa dipertanggungjawabkan.
+## SAMASE
 
-Pertanyaan:
-1. Dari keputusan di atas, mana yang benar-benar kamu pengaruhi dari sisi desain? Contoh yang mungkin: dua beranda (clipper vs creator), keadaan gagal/tertunda/berhasil di penarikan saldo.
-2. Apa peran kamu persis di antara 8 orang di rapat 13 Feb 2026?
-3. Apakah produknya sudah rilis ke produksi? Catatan di vault hanya mengamati staging.
-4. Ada yang tidak berhasil atau yang akan kamu ubah?
+Sumber: `samase-sports-club/12 - Marketing Strategy 2026` (Executive Summary, tabel "Ditinggalkan vs Dipilih", Budget & KPIs).
+- Lima keputusan dengan alasan dan yang ditolak, brief dan reframe, peran, dua kegagalan.
+- Kosong: dampak. Vault hanya berisi target (435 Founding Member, CPM sekitar Rp299 ribu) yang ditandai estimasi kerja. Daily note dan pipeline kanban masih template kosong.
 
-## SAMASE: sengaja dibiarkan kosong
+Perlu kamu jawab:
+1. Berapa Founding Member yang benar-benar terdaftar saat grand opening, dan berapa biaya per member aktual?
+2. Rencana awal "ROI 183% dengan iklan Rp350 juta" itu rencana kamu sendiri atau dokumen klien sebelumnya? Saya menulisnya sebagai "rencana awal" dan "saya tinggalkan". Koreksi kalau salah.
+3. Alasan dua nada (netral digital, Islamic lifestyle offline) tidak tercatat. Kalimat alasannya saya turunkan sendiri. Ganti dengan alasan yang sebenarnya.
 
-Vault berisi **target**, bukan hasil: 435 Founding Member, CPM ~Rp 299k, anggaran Rp 100-150 juta, semuanya ditandai "working estimate, belum final". Itu bukan dampak.
+## Laba.id
 
-Pertanyaan:
-1. Berapa Founding Member yang benar-benar terdaftar waktu grand opening? Berapa lead dan biaya per member aktual?
-2. Target mana yang meleset? Itu bahan refleksi terbaik di studi kasus ini.
-3. Apa yang kamu ubah di tengah jalan karena data campaign?
+Tidak ada catatan di vault mana pun (sudah dicari di seluruh Second Brain).
+- Hanya diisi dari teks yang sudah ada di halaman: peran (seluruh sisi desain), dibagi dengan PM dan tim dev, dan satu keputusan (dua produk di satu sistem).
+- Kosong: brief, reframe, dampak, refleksi.
 
-## Laba.id: sengaja dibiarkan kosong
-
-Tidak ada catatan keputusan atau hasil di vault yang bisa saya temukan.
-
-Pertanyaan:
-1. Waktu kamu jadi product designer pertama, apa brief awalnya, dan apa yang kamu pertanyakan?
-2. Satu keputusan desain untuk pengguna non-akuntan: pilihan, alasan, yang ditolak.
-3. Ada angka (pengguna, transaksi tercatat, tingkat selesai onboarding)? Kalau tidak ada, tulis jujur "belum diukur".
+Perlu kamu jawab:
+1. Waktu ide datang dari PM, apa yang kamu pertanyakan atau ubah dari permintaan awal?
+2. Satu keputusan desain untuk pengguna non-akuntan: pilihan, alasan, dan yang ditolak.
+3. Ada angka (pengguna, transaksi tercatat, onboarding selesai)? Kalau belum diukur, tulis jujur "belum diukur".
 4. Yang tidak berhasil, dan yang akan diubah hari ini.

@@ -385,6 +385,36 @@ export const caseStudies: CaseStudy[] = [
       { id: "Belum ada desainer sebelumnya. Warna, ikon, ukuran, huruf, komponen, design system, dan logo semuanya belum ada.", en: "There was no designer before this. Colour, icons, sizing, type, components, the design system, and the logo did not exist yet." },
       { id: "Dua produk sekaligus: web untuk pembukuan, mobile untuk mencatat saat kejadian.", en: "Two products at once: web for the books, mobile for recording as it happens." },
     ],
+    contribution: {
+      owned: [
+        {
+          id: "Seluruh sisi desain: warna, ikon, ukuran, huruf, komponen, design system, dan logo aplikasi.",
+          en: "The whole design side: colour, icons, sizing, type, components, the design system, and the app logo.",
+        },
+      ],
+      shared: [
+        {
+          id: "Ide produknya datang dari product manager dan tim pengembang.",
+          en: "The product idea came from the product manager and the development team.",
+        },
+      ],
+    },
+    decisions: [
+      {
+        question: {
+          id: "Satu aplikasi, atau dua?",
+          en: "One app, or two?",
+        },
+        chose: {
+          id: "Dua produk di satu sistem: Laba Bisnis di web untuk pembukuan, Laba Saku di ponsel untuk mencatat saat kejadian. Keduanya berbagi token dan komponen yang sama.",
+          en: "Two products on one system: Laba Bisnis on the web for the books, Laba Saku on the phone for recording as it happens. They share the same tokens and components.",
+        },
+        because: {
+          id: "Pemilik usaha yang berpindah dari ponsel ke meja kerja tidak perlu belajar ulang.",
+          en: "A business owner moving from phone to desk does not have to relearn anything.",
+        },
+      },
+    ],
     results: [
       { id: "Rilis 23 Desember 2022 dan sampai sekarang masih dikembangkan.", en: "Released 23 December 2022 and still in active development." },
       { id: "Laba Bisnis dan Laba Saku berbagi token dan komponen yang sama.", en: "Laba Bisnis and Laba Saku share the same tokens and components." },
@@ -1329,6 +1359,142 @@ export const caseStudies: CaseStudy[] = [
         en: "Most content had to be solvable in house to keep the pace. Vendors only for the big productions.",
       },
     ],
+    brief: {
+      id: "Rencana awal bertumpu pada iklan: proyeksi ROI 183% dengan belanja iklan Rp350 juta, dan jumlah lead sebagai ukuran sukses.",
+      en: "The first plan leaned on ads: a projected 183% ROI on Rp350 million of ad spend, with lead count as the measure of success.",
+    },
+    reframe: {
+      id: "Yang perlu dikejar adalah member yang memang cocok, bukan lead sebanyak-banyaknya. Lead yang tidak qualified itu biaya, bukan aset, dan iklan hanya satu dari lima pilar.",
+      en: "What needed chasing was members who actually fit, not as many leads as possible. An unqualified lead is a cost, not an asset, and ads are one of five pillars.",
+    },
+    contribution: {
+      owned: [
+        {
+          id: "Strategi marketing dari positioning sampai funnel, bauran channel, anggaran, dan KPI.",
+          en: "The marketing strategy from positioning to funnel, channel mix, budget, and KPIs.",
+        },
+        {
+          id: "Landing page dan back office yang menjalankannya, saya bangun sendiri.",
+          en: "The landing page and the back office that runs it, which I built myself.",
+        },
+      ],
+      shared: [
+        {
+          id: "Eksekusi ads buying dan kontrol budget dipegang pihak yang ditunjuk klien. Arahan strategis, evaluasi performa, dan koordinasi tetap di saya. Anggaran dan target belum final karena masih perlu diselaraskan dengan Finance dan Ops tim SAMASE.",
+          en: "Ads buying and budget control sat with a party the client appointed. Strategy, performance review, and coordination stayed with me. Budget and targets are not final, as they still need aligning with the SAMASE team's Finance and Ops.",
+        },
+      ],
+    },
+    decisions: [
+      {
+        question: {
+          id: "Dari mana orang masuk ke funnel: iklan langsung menawarkan keanggotaan, atau ada pintu yang lebih ringan?",
+          en: "Where do people enter the funnel: an ad offering membership straight away, or a lighter door?",
+        },
+        chose: {
+          id: "Postural screening gratis lewat MOTI sebagai pintu masuk. Alurnya awareness, screening, appointment, lalu closing.",
+          en: "A free postural screening through MOTI as the entry point. The path runs awareness, screening, appointment, then closing.",
+        },
+        because: {
+          id: "Orang datang karena solusi, bukan karena promosi gym. Nilainya tinggi dan hambatannya rendah.",
+          en: "People come for a solution, not a gym promotion. The value is high and the barrier is low.",
+        },
+        rejected: {
+          id: "Mendorong iklan langsung ke Founding Member, dari dingin ke panas.",
+          en: "Pushing ads straight to Founding Membership, from cold to hot.",
+        },
+      },
+      {
+        question: {
+          id: "Bagaimana membelanjakan anggaran iklan tanpa tahu channel mana yang berhasil?",
+          en: "How to spend an ad budget without knowing which channel works?",
+        },
+        chose: {
+          id: "Tiap channel diuji dulu dengan Rp500 ribu per minggu. Hanya channel dengan CPL yang terbukti yang ditambah anggarannya.",
+          en: "Each channel is tested first at Rp500,000 a week. Only a channel with a proven CPL gets more budget.",
+        },
+        because: {
+          id: "Skala hanya masuk akal untuk channel yang sudah terbukti. Tanpa itu, uang habis di tebakan.",
+          en: "Scaling only makes sense for a channel that has proven itself. Without that, money goes on guesses.",
+        },
+        rejected: {
+          id: "Menyebar anggaran ke semua channel sekaligus, dan proyeksi ROI 183% dengan iklan Rp350 juta.",
+          en: "Spreading budget across every channel at once, and the 183% ROI projection on Rp350 million of ads.",
+        },
+      },
+      {
+        question: {
+          id: "Apa definisi sukses yang dipakai tim?",
+          en: "What counts as success for the team?",
+        },
+        chose: {
+          id: "Cost per Member. Lead hanya dihitung kalau lolos empat kriteria kualifikasi.",
+          en: "Cost per Member. A lead only counts if it passes four qualification criteria.",
+        },
+        because: {
+          id: "Angka lead yang tinggi tidak berarti kalau tidak ada yang membayar.",
+          en: "A high lead count means nothing if nobody pays.",
+        },
+        rejected: {
+          id: "CPL rendah sebagai ukuran sukses, dengan setiap klik iklan dihitung sebagai lead.",
+          en: "A low CPL as the measure of success, with every ad click counted as a lead.",
+        },
+      },
+      {
+        question: {
+          id: "Siapa wajah brand-nya: satu tokoh, atau beberapa suara?",
+          en: "Who is the face of the brand: one figure, or several voices?",
+        },
+        chose: {
+          id: "Tiga suara: Coach Raihan untuk sains olahraga (Fitspace), Pak Asep untuk klinis (Physio), dan tim SAMASE untuk payung brand dan podcast.",
+          en: "Three voices: Coach Raihan for sports science (Fitspace), Pak Asep for clinical (Physio), and the SAMASE team for the umbrella brand and podcast.",
+        },
+        because: {
+          id: "Tiap lini punya keahlian yang berbeda, dan tiga suara yang jelas lebih dipercaya daripada satu tokoh yang mengaku serba bisa.",
+          en: "Each line has different expertise, and three clear voices are more believable than one figure claiming to do it all.",
+        },
+        rejected: {
+          id: "Kampanye offline tanpa struktur dan satu tokoh serba bisa.",
+          en: "An unstructured offline campaign and a single do-it-all figure.",
+        },
+      },
+      {
+        question: {
+          id: "Satu nada untuk semua channel, atau dipisah?",
+          en: "One tone for every channel, or split by channel?",
+        },
+        chose: {
+          id: "Dua nada. Digital modern, eksklusif, dan netral. Offline, di Halal Fair dan Dauroh, memakai nada Islamic lifestyle.",
+          en: "Two tones. Digital is modern, exclusive, and neutral. Offline, at the Halal Fair and Dauroh, uses an Islamic lifestyle tone.",
+        },
+        because: {
+          id: "Tiap channel menjangkau audiens dan konteks yang berbeda, jadi nadanya dipisah per channel.",
+          en: "Each channel reaches a different audience and context, so the tone is set per channel.",
+        },
+        rejected: {
+          id: "Satu nada netral untuk semua channel.",
+          en: "A single neutral tone for every channel.",
+        },
+      },
+    ],
+    reflection: {
+      didntWork: [
+        {
+          id: "Rencana pertama mengejar jumlah lead dan proyeksi ROI 183% dari iklan Rp350 juta. Saya tinggalkan karena lead yang tidak qualified hanya menambah biaya.",
+          en: "The first plan chased lead volume and a projected 183% ROI on Rp350 million of ads. I dropped it because unqualified leads only add cost.",
+        },
+        {
+          id: "Anggaran dan KPI masih berupa estimasi kerja. Angka pastinya belum diselaraskan dengan Finance dan Ops sebelum target disusun.",
+          en: "The budget and KPIs are still working estimates. The numbers were not aligned with Finance and Ops before the targets were set.",
+        },
+      ],
+      doDifferently: [
+        {
+          id: "Selaraskan angka anggaran dengan Finance dan Ops sebelum menyusun target, bukan sesudahnya.",
+          en: "Align the budget with Finance and Ops before setting targets, not after.",
+        },
+      ],
+    },
     results: [
       { id: "Landing page live di samasesportsclub.com, dengan halaman terpisah untuk Fitspace, Physio, dan Padel.", en: "The landing page is live at samasesportsclub.com, with separate pages for Fitspace, Physio, and Padel." },
       { id: "Back office dipakai tim untuk pendaftaran, pipeline lead, agenda, kasir, transaksi, rekonsiliasi, laporan, dan analitik.", en: "The back office runs registration, the lead pipeline, the agenda, cashier, transactions, reconciliation, reporting, and analytics for the team." },
@@ -1488,6 +1654,120 @@ export const caseStudies: CaseStudy[] = [
       { id: "Uang berpindah di dalam produk, jadi dompet, penarikan saldo, dan riwayat transaksi harus benar sejak versi pertama.", en: "Money moves inside the product, so wallet, withdrawal, and transaction history had to be right from the first version." },
       { id: "Dua platform sekaligus, web dan mobile, dengan komponen yang sama.", en: "Two platforms at once, web and mobile, on the same components." },
     ],
+    brief: {
+      id: "Flow diagram dan pitch awal: clipper langsung mengambil dan mengerjakan project tanpa melamar atau menunggu persetujuan, hadiahnya nominal tetap per klip, dan project langsung tayang begitu saldo escrow terkunci.",
+      en: "The original flow diagram and pitch: a clipper takes a project and works on it without applying or waiting for approval, the reward is a flat amount per clip, and a project goes live the moment its escrow balance locks.",
+    },
+    reframe: {
+      id: "Waktu produknya dibangun, masalahnya lebih rumit. Dua sisi dengan kepentingan berlawanan dan uang yang berpindah butuh komisi yang mengikuti performa (CPM), dua tipe project (Publik dan Eksklusif), dan gerbang moderasi admin sebelum project tampil.",
+      en: "Once it was being built, the problem turned out to be harder. Two sides with opposing interests and money moving between them needed pay that follows performance (CPM), two project types (Public and Exclusive), and an admin moderation gate before a project appears.",
+    },
+    contribution: {
+      owned: [
+        {
+          id: "Memelihara dokumentasi produk Phase 1 dan 2: PRD per modul, ERD, catatan keputusan, dan test case.",
+          en: "Kept the product documentation for Phases 1 and 2: PRDs per module, ERDs, decision records, and test cases.",
+        },
+      ],
+      shared: [
+        {
+          id: "Keputusan produk dan UX diambil bersama di rapat dev 13 Februari 2026. Sistemnya dibangun tim pengembang dari vendor KredoCode, dan kebutuhan fitur Phase 2 datang dari brief klien.",
+          en: "Product and UX decisions were taken together in the dev meeting of 13 February 2026. The system was built by the KredoCode vendor's developers, and the Phase 2 feature needs came from the client's brief.",
+        },
+      ],
+      team: {
+        id: "Delapan orang di rapat dev, tim pengembang dari vendor KredoCode.",
+        en: "Eight people in the dev meeting, the developers from the KredoCode vendor.",
+      },
+    },
+    decisions: [
+      {
+        by: "team",
+        question: {
+          id: "Komisi clipper: nominal tetap per klip, atau per 1.000 views?",
+          en: "Clipper pay: a flat amount per clip, or per 1,000 views?",
+        },
+        chose: {
+          id: "Per 1.000 views (CPM), dengan batas minimum dan maksimum views per klip. Kartu project menampilkan komisinya, misalnya Rp8 per 1.500 views.",
+          en: "Per 1,000 views (CPM), with a minimum and maximum of views per clip. The project card shows the pay, for example Rp8 per 1,500 views.",
+        },
+        because: {
+          id: "Klip yang jauh melampaui target dibayar sebanding, bukan dipotong di nilai tetap. Creator menetapkan satu harga per 1.000 views dan dashboard bisa langsung memperkirakan total views dari anggaran. Istilahnya juga standar di pasar klip.",
+          en: "A clip that far outruns its target is paid in proportion, not capped at a flat figure. A creator sets one price per 1,000 views and the dashboard can estimate total views straight from the budget. The term is also standard in the clipping market.",
+        },
+        rejected: {
+          id: "Hadiah tetap per klip, seperti di flow diagram dan quotation awal.",
+          en: "A flat reward per clip, as in the original flow diagram and quotation.",
+        },
+      },
+      {
+        by: "team",
+        question: {
+          id: "Creator ingin mengubah harga CPM project yang sudah berjalan. Boleh diedit langsung?",
+          en: "A creator wants to change the CPM of a running project. Can it be edited in place?",
+        },
+        chose: {
+          id: "Tidak. Harga diubah lewat tombol Duplikat, yang membuat project baru.",
+          en: "No. The price changes through a Duplicate button, which creates a new project.",
+        },
+        because: {
+          id: "Mengubah CPM di tempat akan mengganggu klip yang sedang dikerjakan dan escrow yang sudah terkunci.",
+          en: "Changing the CPM in place would disturb clips already in progress and the escrow already locked.",
+        },
+      },
+      {
+        by: "team",
+        question: {
+          id: "Platform mengambil fee dari dua sisi. Bagaimana agar pengguna tidak merasa dipotong?",
+          en: "The platform takes a fee from both sides. How do users avoid feeling cut?",
+        },
+        chose: {
+          id: "Fee dipotong di kedua sisi dan sengaja dibuat tidak terasa. Saldo menampilkan perkiraan pendapatan.",
+          en: "The fee is taken on both sides and made deliberately unobtrusive. The balance shows estimated earnings.",
+        },
+        because: {
+          id: "Dicatat di rapat sebagai keputusan UX. Persentase pastinya belum terverifikasi, jadi tidak saya tuliskan di sini.",
+          en: "Recorded in the meeting as a UX decision. The exact percentage is not verified, so I do not state it here.",
+        },
+      },
+      {
+        by: "team",
+        question: {
+          id: "Leaderboard masuk Phase 1 atau tidak?",
+          en: "Does a leaderboard go into Phase 1?",
+        },
+        chose: {
+          id: "Ditunda ke Phase 2.",
+          en: "Deferred to Phase 2.",
+        },
+        because: {
+          id: "Konsepnya sudah aman, tapi leaderboard baru berarti kalau penggunanya sudah cukup banyak.",
+          en: "The concept is settled, but a leaderboard only means something once there are enough users.",
+        },
+      },
+    ],
+    reflection: {
+      didntWork: [
+        {
+          id: "Di dokumen Phase 2, saya sempat menulis Eksklusif sebagai salah satu pilihan layanan, mengikuti urutan di brief klien. Itu keliru. Tim mengoreksinya pada 6 Juni 2026: Eksklusif adalah program internal non-CPM, bukan pilihan layanan.",
+          en: "In the Phase 2 document I once listed Exclusive as one of the service options, following the order in the client's brief. That was wrong. The team corrected it on 6 June 2026: Exclusive is an internal non-CPM programme, not a service option.",
+        },
+        {
+          id: "Phase 1 tidak punya catatan keputusan atau catatan rilis resmi, jadi dokumentasinya saya susun mundur dari staging. Banyak butirnya masih bertanda perlu diverifikasi.",
+          en: "Phase 1 had no formal decision records or release notes, so I wrote its documentation backwards from staging. Many items are still marked as needing verification.",
+        },
+      ],
+      doDifferently: [
+        {
+          id: "Tanyakan arti istilah di brief klien ke tim sebelum menuliskannya sebagai spesifikasi.",
+          en: "Ask the team what a term in the client's brief means before writing it down as a spec.",
+        },
+        {
+          id: "Minta keputusan dicatat saat diambil, supaya tidak perlu direkonstruksi sesudahnya.",
+          en: "Ask for decisions to be recorded when they are made, so they do not have to be reconstructed later.",
+        },
+      ],
+    },
     sections: [
       {
         heading: { id: "Satu produk, dua beranda", en: "One product, two home pages" },
