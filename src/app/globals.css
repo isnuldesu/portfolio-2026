@@ -1172,6 +1172,36 @@ html[data-intro="play"] .intro {
   margin-top: 0.8mm;
 }
 
+/* Cover letter (local use): shorter hero, wider letter column. */
+.cv-hero-compact {
+  grid-template-columns: 38mm 1fr;
+}
+
+.cv-hero-compact .cv-art {
+  height: 38mm;
+}
+
+.cv-cols-letter {
+  grid-template-columns: 1.75fr 1fr;
+}
+
+.cv-letter p {
+  font-size: 9.6pt;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.cv-letter p + p {
+  margin-top: 3.6mm;
+}
+
+.cv-letter .cv-signoff {
+  font-family: var(--font-display), var(--font-body), sans-serif;
+  font-size: 11pt;
+  font-weight: 700;
+  color: #ffffff;
+}
+
 /* Footer -------------------------------------------------------------------- */
 
 .cv-foot {
