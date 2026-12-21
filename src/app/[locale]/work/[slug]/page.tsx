@@ -71,6 +71,14 @@ export default async function CaseStudyPage({
   const next = siblings[(index + 1) % siblings.length];
   const number = caseStudies.findIndex((entry) => entry.slug === study.slug) + 1;
 
+  // Impact for the meta column: the sourced list when there is one, the older
+  // plain results otherwise.
+  const headline = (
+    study.impact?.map((item) => ({ text: t(item.text, locale) })) ??
+    study.results?.map((item) => ({ text: t(item, locale) })) ??
+    []
+  ).slice(0, 2);
+
   const links =
     study.links ??
     (study.link
@@ -91,18 +99,55 @@ export default async function CaseStudyPage({
     })),
   ].filter((plate, i, all) => all.findIndex((other) => other.src === plate.src) === i);
 
-  // Notes: the problem and constraints first, then each process section.
+  // Notes, in the order a walkthrough is told: overview, the problem (the
+  // brief as handed over, then as it turned out to be), my part, the
+  // decisions, the work itself, the impact, and a look back. Every part is
+  // optional and a part with nothing in it is left out, never filled in.
+  const c = ui.caseStudy;
   const notes: Extract<ReelEntry, { kind: "text" }>[] = [
-    { kind: "text", label: t(ui.caseStudy.overview, locale).toUpperCase(), body: t(study.summary, locale) },
+    { kind: "text", label: t(c.overview, locale).toUpperCase(), body: t(study.summary, locale) },
   ];
-  if (study.problem) {
+
+  if (study.problem || study.brief || study.reframe) {
+    const rows = [
+      study.brief && { term: t(c.brief, locale), text: t(study.brief, locale) },
+      study.reframe && { term: t(c.reframe, locale), text: t(study.reframe, locale) },
+    ].filter((row): row is { term: string; text: string } => Boolean(row));
     notes.push({
       kind: "text",
-      label: t(ui.caseStudy.problem, locale).toUpperCase(),
-      body: t(study.problem, locale),
+      label: t(c.problem, locale).toUpperCase(),
+      body: study.problem ? t(study.problem, locale) : undefined,
       bullets: study.constraints?.map((item) => t(item, locale)),
+      rows,
     });
   }
+
+  if (study.contribution) {
+    const { owned, shared, team, influence } = study.contribution;
+    const rows = [
+      owned.length && { term: t(c.owned, locale), text: owned.map((item) => t(item, locale)).join(" ") },
+      shared?.length && { term: t(c.shared, locale), text: shared.map((item) => t(item, locale)).join(" ") },
+      team && { term: t(c.team, locale), text: t(team, locale) },
+      influence && { term: t(c.influence, locale), text: t(influence, locale) },
+    ].filter((row): row is { term: string; text: string } => Boolean(row));
+    if (rows.length) {
+      notes.push({ kind: "text", label: t(c.contribution, locale).toUpperCase(), rows });
+    }
+  }
+
+  study.decisions?.forEach((decision, i) =>
+    notes.push({
+      kind: "text",
+      label: `${t(c.decision, locale).toUpperCase()} ${pad(i + 1)}`,
+      heading: t(decision.question, locale),
+      rows: [
+        { term: t(c.chose, locale), text: t(decision.chose, locale) },
+        { term: t(c.because, locale), text: t(decision.because, locale) },
+        ...(decision.rejected ? [{ term: t(c.rejected, locale), text: t(decision.rejected, locale) }] : []),
+      ],
+    }),
+  );
+
   study.sections.forEach((section, i) =>
     notes.push({
       kind: "text",
@@ -112,6 +157,31 @@ export default async function CaseStudyPage({
       bullets: section.bullets?.map((item) => t(item, locale)),
     }),
   );
+
+  if (study.impact?.length) {
+    notes.push({
+      kind: "text",
+      label: t(c.impact, locale).toUpperCase(),
+      rows: study.impact.map((item) => ({
+        term: [t(c.impactKind[item.kind], locale), item.source && t(item.source, locale)]
+          .filter(Boolean)
+          .join(", "),
+        text: t(item.text, locale),
+      })),
+    });
+  }
+
+  if (study.reflection) {
+    const { didntWork, doDifferently } = study.reflection;
+    notes.push({
+      kind: "text",
+      label: t(c.reflection, locale).toUpperCase(),
+      rows: [
+        ...didntWork.map((item) => ({ term: t(c.didntWork, locale), text: t(item, locale) })),
+        ...doDifferently.map((item) => ({ term: t(c.doDifferently, locale), text: t(item, locale) })),
+      ],
+    });
+  }
 
   // Interleave: a plate, then a note, until either runs out.
   const entries: ReelEntry[] = [];
@@ -156,13 +226,20 @@ export default async function CaseStudyPage({
                 <dt className="text-muted-foreground">{t(ui.caseStudy.client, locale)}</dt>
                 <dd>{t(study.client, locale)}</dd>
 
-                {study.results?.length ? (
+                {study.contribution?.team ? (
+                  <>
+                    <dt className="text-muted-foreground">{t(ui.caseStudy.team, locale)}</dt>
+                    <dd>{t(study.contribution.team, locale)}</dd>
+                  </>
+                ) : null}
+
+                {headline.length ? (
                   <>
                     <dt className="text-muted-foreground">{t(ui.caseStudy.impact, locale)}</dt>
                     <dd>
                       <ul className="space-y-1.5">
-                        {study.results.slice(0, 2).map((item) => (
-                          <li key={t(item, "en")}>{t(item, locale)}</li>
+                        {headline.map((item) => (
+                          <li key={item.text}>{item.text}</li>
                         ))}
                       </ul>
                     </dd>

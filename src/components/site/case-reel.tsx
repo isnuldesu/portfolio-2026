@@ -12,7 +12,15 @@ import { play } from "@/lib/sound";
 
 export type ReelEntry =
   | { kind: "image"; src: string; width: number; height: number; alt: string; caption?: string }
-  | { kind: "text"; label: string; heading?: string; body?: string; bullets?: string[] };
+  | {
+      kind: "text";
+      label: string;
+      heading?: string;
+      body?: string;
+      bullets?: string[];
+      /** Labelled lines under the body, for decisions and the role split. */
+      rows?: { term: string; text: string }[];
+    };
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -159,6 +167,16 @@ export function CaseReel({ entries, title }: { entries: ReelEntry[]; title: stri
                         </li>
                       ))}
                     </ul>
+                  ) : null}
+                  {entry.rows?.length ? (
+                    <dl className="mt-5 space-y-4 border-t border-border pt-5">
+                      {entry.rows.map((row) => (
+                        <div key={row.term + row.text} className="grid gap-1 sm:grid-cols-[9rem_1fr] sm:gap-4">
+                          <dt className="label-text text-muted-foreground">{row.term}</dt>
+                          <dd className="text-base leading-relaxed text-foreground/80">{row.text}</dd>
+                        </div>
+                      ))}
+                    </dl>
                   ) : null}
                 </m.li>
               );

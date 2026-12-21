@@ -18,6 +18,22 @@ export type GalleryItem = {
 };
 export type CaseSection = { heading: L; body: L; bullets?: L[] };
 
+/** One design decision: the question it answered, the call made, and why. */
+export type Decision = { question: L; chose: L; because: L; rejected?: L };
+
+/** What was owned alone, what was shared, and how big the room was. */
+export type Contribution = { owned: L[]; shared?: L[]; team?: L; influence?: L };
+
+/**
+ * How a claim of impact is known. Shown next to the claim, so a measured
+ * number and an observation are never mistaken for each other.
+ */
+export type ImpactKind = "measured" | "observed" | "qualitative";
+export type Impact = { text: L; kind: ImpactKind; source?: L };
+
+/** An honest look back: what fell short, and what would change today. */
+export type Reflection = { didntWork: L[]; doDifferently: L[] };
+
 /**
  * The eight-plate series for a project, generated in Gemini (Nano Banana Pro)
  * from the original deck slides and cut to 2048 by 1449. Plate 01 is the
@@ -80,6 +96,21 @@ export type CaseStudy = {
   sections: CaseSection[];
   /** Only ever facts. Left empty where no number is known. */
   results?: L[];
+  /**
+   * "full" case studies tell the whole story (brief, role, decisions, impact,
+   * reflection); "brief" ones carry the problem and a short look back, and
+   * let the plates do the talking. Unset reads as "brief".
+   */
+  depth?: "full" | "brief";
+  /** The brief as it was handed over, before it was questioned. */
+  brief?: L;
+  /** The problem as it turned out to be, after asking why. */
+  reframe?: L;
+  contribution?: Contribution;
+  decisions?: Decision[];
+  /** Impact with its source. When present it replaces `results` on the page. */
+  impact?: Impact[];
+  reflection?: Reflection;
   typefaces?: L[];
   palette?: Swatch[];
   /** Drives the live specimen block on the detail page. */
@@ -90,6 +121,7 @@ export type CaseStudy = {
 export const caseStudies: CaseStudy[] = [
   {
     slug: "luna-pos",
+    depth: "full",
     title: "Luna POS",
     category: "product",
     roleGroup: "product",
@@ -185,6 +217,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "laba-id",
+    depth: "full",
     title: "Laba.id",
     category: "product",
     roleGroup: "product",
@@ -1119,6 +1152,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "samase-sports-club",
+    depth: "full",
     title: "SAMASE Sports Club",
     category: "strategy",
     roleGroup: "marketing",
@@ -1298,6 +1332,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "tokoclippers",
+    depth: "full",
     title: "TokoClippers",
     category: "product",
     roleGroup: "product",
